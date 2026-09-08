@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5485954d14dfb9a4c8ead8edb0ded5b1, type: 3}
   m_Name: LiftGammaGain
   m_EditorClassIdentifier: 
-  active: 0
+  active: 1
   lift:
     m_OverrideState: 1
     m_Value: {x: 1, y: 1, z: 1, w: 0}
@@ -34,7 +34,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 70afe9e12c7a7ed47911bb608a23a8ff, type: 3}
   m_Name: SplitToning
   m_EditorClassIdentifier: 
-  active: 0
+  active: 1
   shadows:
     m_OverrideState: 1
     m_Value: {r: 0.5, g: 0.5, b: 0.5, a: 1}
@@ -94,7 +94,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ccf1aba9553839d41ae37dd52e9ebcce, type: 3}
   m_Name: MotionBlur
   m_EditorClassIdentifier: 
-  active: 1
+  active: 0
   mode:
     m_OverrideState: 1
     m_Value: 0
@@ -158,7 +158,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66f335fb1ffd8684294ad653bf1c7564, type: 3}
   m_Name: ColorAdjustments
   m_EditorClassIdentifier: 
-  active: 0
+  active: 1
   postExposure:
     m_OverrideState: 1
     m_Value: 0
@@ -189,13 +189,13 @@ MonoBehaviour:
   active: 1
   type:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 9
   intensity:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 1
   response:
     m_OverrideState: 1
-    m_Value: 0.8
+    m_Value: 1
   texture:
     m_OverrideState: 1
     m_Value: {fileID: 0}
@@ -211,10 +211,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97c23e3b12dc18c42a140437e53d3951, type: 3}
   m_Name: Tonemapping
   m_EditorClassIdentifier: 
-  active: 0
+  active: 1
   mode:
     m_OverrideState: 1
-    m_Value: 1
+    m_Value: 0
   neutralHDRRangeReductionMode:
     m_OverrideState: 1
     m_Value: 2
@@ -299,6 +299,28 @@ MonoBehaviour:
   cropToFit:
     m_OverrideState: 1
     m_Value: 1
+--- !u!114 &-3695368106159637079
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35a1bd58dd7548198609eabd8ae2bb7d, type: 3}
+  m_Name: Pixelation
+  m_EditorClassIdentifier: 
+  active: 1
+  widthPixelation:
+    m_OverrideState: 1
+    m_Value: 512
+  heightPixelation:
+    m_OverrideState: 1
+    m_Value: 512
+  colorPrecision:
+    m_OverrideState: 1
+    m_Value: 32
 --- !u!114 &-1410297666881709256
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -311,13 +333,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6bd486065ce11414fa40e631affc4900, type: 3}
   m_Name: ProbeVolumesOptions
   m_EditorClassIdentifier: 
-  active: 1
+  active: 0
   normalBias:
     m_OverrideState: 1
-    m_Value: 0.33
+    m_Value: 0.05
   viewBias:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 0.1
   scaleBiasWithMinProbeDistance:
     m_OverrideState: 1
     m_Value: 0
@@ -329,7 +351,7 @@ MonoBehaviour:
     m_Value: 1
   leakReductionMode:
     m_OverrideState: 1
-    m_Value: 1
+    m_Value: 2
   minValidDotProductValue:
     m_OverrideState: 1
     m_Value: 0.1
@@ -404,7 +426,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 221518ef91623a7438a71fef23660601, type: 3}
   m_Name: WhiteBalance
   m_EditorClassIdentifier: 
-  active: 0
+  active: 1
   temperature:
     m_OverrideState: 1
     m_Value: 0
@@ -465,6 +487,8 @@ MonoBehaviour:
   - {fileID: -6288072647309666549}
   - {fileID: 7518938298396184218}
   - {fileID: -1410297666881709256}
+  - {fileID: 3465966605272259882}
+  - {fileID: 1154007401818929714}
 --- !u!114 &853819529557874667
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -477,7 +501,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 06437c1ff663d574d9447842ba0a72e4, type: 3}
   m_Name: ScreenSpaceLensFlare
   m_EditorClassIdentifier: 
-  active: 0
+  active: 1
   intensity:
     m_OverrideState: 1
     m_Value: 0
@@ -544,7 +568,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 558a8e2b6826cf840aae193990ba9f2e, type: 3}
   m_Name: ShadowsMidtonesHighlights
   m_EditorClassIdentifier: 
-  active: 0
+  active: 1
   shadows:
     m_OverrideState: 1
     m_Value: {x: 1, y: 1, z: 1, w: 0}
@@ -553,7 +577,7 @@ MonoBehaviour:
     m_Value: {x: 1, y: 1, z: 1, w: 0}
   highlights:
     m_OverrideState: 1
-    m_Value: {x: 0.99008685, y: 0.9755119, z: 1, w: 1}
+    m_Value: {x: 1, y: 1, z: 1, w: 0}
   shadowsStart:
     m_OverrideState: 1
     m_Value: 0
@@ -566,6 +590,199 @@ MonoBehaviour:
   highlightsEnd:
     m_OverrideState: 1
     m_Value: 1
+--- !u!114 &1154007401818929714
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24a169137338a2f47986f6bc8e00dfe8, type: 3}
+  m_Name: CRTSettings
+  m_EditorClassIdentifier: 
+  active: 0
+  Enabled:
+    m_OverrideState: 1
+    m_Value: 1
+  ShowInSceneView:
+    m_OverrideState: 1
+    m_Value: 0
+  EnableScreenSettings:
+    m_OverrideState: 1
+    m_Value: 1
+  ScreenResolution:
+    m_OverrideState: 1
+    m_Value: {x: 640, y: 480}
+  UseMaxFPS:
+    m_OverrideState: 1
+    m_Value: 0
+  RefreshRate:
+    m_OverrideState: 1
+    m_Value: 50
+  DecayRate:
+    m_OverrideState: 1
+    m_Value: 0.9
+  EnableInterlacedRendering:
+    m_OverrideState: 1
+    m_Value: 1
+  EnableScreenBend:
+    m_OverrideState: 1
+    m_Value: 1
+  ScreenBend:
+    m_OverrideState: 1
+    m_Value: 4
+  EnableVignette:
+    m_OverrideState: 1
+    m_Value: 1
+  ScreenRoundness:
+    m_OverrideState: 1
+    m_Value: 1
+  VignetteOpacity:
+    m_OverrideState: 1
+    m_Value: 1
+  EnableScanlines:
+    m_OverrideState: 1
+    m_Value: 1
+  ScanLineVerticalOpacity:
+    m_OverrideState: 1
+    m_Value: 0
+  ScanLineHorizontalOpacity:
+    m_OverrideState: 1
+    m_Value: 1
+  ScanLineVerticalSpeed:
+    m_OverrideState: 1
+    m_Value: 0.1
+  ScanLineHorizontalSpeed:
+    m_OverrideState: 1
+    m_Value: -0.2
+  ScanLineStrength:
+    m_OverrideState: 1
+    m_Value: 0.2
+  EnableNoise:
+    m_OverrideState: 1
+    m_Value: 1
+  NoiseScale:
+    m_OverrideState: 1
+    m_Value: 0.9
+  NoiseRBGOffsetX:
+    m_OverrideState: 1
+    m_Value: 0.4
+  NoiseRBGOffsetY:
+    m_OverrideState: 1
+    m_Value: 0.7
+  NoiseSpeed:
+    m_OverrideState: 1
+    m_Value: 0.1
+  NoiseFade:
+    m_OverrideState: 1
+    m_Value: 0.55
+  EnableVhs:
+    m_OverrideState: 1
+    m_Value: 1
+  VhsSmear:
+    m_OverrideState: 1
+    m_Value: 0.95
+  EnableTrackerLine:
+    m_OverrideState: 1
+    m_Value: 1
+  TrackingSpeed:
+    m_OverrideState: 1
+    m_Value: 4
+  TrackingJitter:
+    m_OverrideState: 1
+    m_Value: 4
+  EnableGlitch:
+    m_OverrideState: 1
+    m_Value: 1
+  GlitchChance:
+    m_OverrideState: 1
+    m_Value: 0.2
+  GlitchLength:
+    m_OverrideState: 1
+    m_Value: 15
+  EnableSignalInterference:
+    m_OverrideState: 1
+    m_Value: 1
+  InterferenceFrequency:
+    m_OverrideState: 1
+    m_Value: 70
+  InterferenceAmplitude:
+    m_OverrideState: 1
+    m_Value: 0.25
+  EnableChromaticAberration:
+    m_OverrideState: 1
+    m_Value: 1
+  ChromaticOffset:
+    m_OverrideState: 1
+    m_Value: 0
+  ChromaticOffsetSpeed:
+    m_OverrideState: 1
+    m_Value: 0.1
+  EnableSubPixels:
+    m_OverrideState: 1
+    m_Value: 1
+  SubPixelMode:
+    m_OverrideState: 1
+    m_Value: 0
+  SubPixelDensity:
+    m_OverrideState: 1
+    m_Value: 100
+  EnableUnsharp:
+    m_OverrideState: 1
+    m_Value: 1
+  UnsharpAmount:
+    m_OverrideState: 1
+    m_Value: 1.5
+  UnsharpRadius:
+    m_OverrideState: 1
+    m_Value: 1
+  UnsharpThreshold:
+    m_OverrideState: 1
+    m_Value: 0.02
+  EnableClampColor:
+    m_OverrideState: 1
+    m_Value: 1
+  ClampBlack:
+    m_OverrideState: 1
+    m_Value: 0.05
+  ClampWhite:
+    m_OverrideState: 1
+    m_Value: 0.95
+  ShadowTint:
+    m_OverrideState: 1
+    m_Value: {r: 0.7, g: 0.6, b: 0.9, a: 1}
+  EnableColorAdjustment:
+    m_OverrideState: 1
+    m_Value: 1
+  Gamma:
+    m_OverrideState: 1
+    m_Value: 0.374
+  Brightness:
+    m_OverrideState: 1
+    m_Value: 0.5
+  Contrast:
+    m_OverrideState: 1
+    m_Value: 0.5
+  Saturation:
+    m_OverrideState: 1
+    m_Value: 0.5
+  Hue:
+    m_OverrideState: 1
+    m_Value: 0
+  RedShift:
+    m_OverrideState: 1
+    m_Value: 0
+  BlueShift:
+    m_OverrideState: 1
+    m_Value: 0
+  GreenShift:
+    m_OverrideState: 1
+    m_Value: 0
+  IsMonochrome:
+    m_OverrideState: 1
+    m_Value: 0
 --- !u!114 &1666464333004379222
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -578,7 +795,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3eb4b772797da9440885e8bd939e9560, type: 3}
   m_Name: ColorCurves
   m_EditorClassIdentifier: 
-  active: 0
+  active: 1
   master:
     m_OverrideState: 1
     m_Value:
@@ -767,7 +984,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e021b4c809a781e468c2988c016ebbea, type: 3}
   m_Name: ColorLookup
   m_EditorClassIdentifier: 
-  active: 0
+  active: 1
   texture:
     m_OverrideState: 1
     m_Value: {fileID: 0}
@@ -775,6 +992,247 @@ MonoBehaviour:
   contribution:
     m_OverrideState: 1
     m_Value: 0
+--- !u!114 &1966086740100661316
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4265a041954897941afec871c608473b, type: 3}
+  m_Name: Crt
+  m_EditorClassIdentifier: 
+  active: 1
+  scanlinesWeight:
+    m_OverrideState: 1
+    m_Value: 1
+  noiseWeight:
+    m_OverrideState: 1
+    m_Value: 1
+  screenBendX:
+    m_OverrideState: 1
+    m_Value: 1000
+  screenBendY:
+    m_OverrideState: 1
+    m_Value: 1000
+  vignetteAmount:
+    m_OverrideState: 1
+    m_Value: 0
+  vignetteSize:
+    m_OverrideState: 1
+    m_Value: 2
+  vignetteRounding:
+    m_OverrideState: 1
+    m_Value: 2
+  vignetteSmoothing:
+    m_OverrideState: 1
+    m_Value: 1
+  scanlinesDensity:
+    m_OverrideState: 1
+    m_Value: 200
+  scanlinesSpeed:
+    m_OverrideState: 1
+    m_Value: -10
+  noiseAmount:
+    m_OverrideState: 1
+    m_Value: 250
+  chromaticRed:
+    m_OverrideState: 1
+    m_Value: {x: 0, y: 0}
+  chromaticGreen:
+    m_OverrideState: 1
+    m_Value: {x: 0, y: 0}
+  chromaticBlue:
+    m_OverrideState: 1
+    m_Value: {x: 0, y: 0}
+  grilleOpacity:
+    m_OverrideState: 1
+    m_Value: 0.4
+  grilleCounterOpacity:
+    m_OverrideState: 1
+    m_Value: 0.2
+  grilleResolution:
+    m_OverrideState: 1
+    m_Value: 360
+  grilleCounterResolution:
+    m_OverrideState: 1
+    m_Value: 540
+  grilleUvRotation:
+    m_OverrideState: 1
+    m_Value: 90
+  grilleBrightness:
+    m_OverrideState: 1
+    m_Value: 15
+  grilleUvMidPoint:
+    m_OverrideState: 1
+    m_Value: 0.5
+  grilleShift:
+    m_OverrideState: 1
+    m_Value: {x: 1, y: 1, z: 1}
+--- !u!114 &2226321431968355409
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ea62842ddb6960488930897ba9ce398, type: 3}
+  m_Name: Dithering
+  m_EditorClassIdentifier: 
+  active: 1
+  patternIndex:
+    m_OverrideState: 1
+    m_Value: 0
+  ditherThreshold:
+    m_OverrideState: 1
+    m_Value: 512
+  ditherStrength:
+    m_OverrideState: 1
+    m_Value: 1
+  ditherScale:
+    m_OverrideState: 1
+    m_Value: 2
+--- !u!114 &3465966605272259882
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dbed17f5f145d64589ad7ae3c637fc3, type: 3}
+  m_Name: PSXEffectSettings
+  m_EditorClassIdentifier: 
+  active: 0
+  Enabled:
+    m_OverrideState: 1
+    m_Value: 1
+  ShowInSceneView:
+    m_OverrideState: 1
+    m_Value: 0
+  AmbientColor:
+    m_OverrideState: 1
+    m_Value: {r: 0, g: 0, b: 0, a: 1}
+  EnablePixelation:
+    m_OverrideState: 1
+    m_Value: 1
+  EnableLetterbox:
+    m_OverrideState: 1
+    m_Value: 0
+  PixelResolution:
+    m_OverrideState: 1
+    m_Value: {x: 256, y: 256}
+  EnableColorPrecision:
+    m_OverrideState: 1
+    m_Value: 1
+  ColorPrecision:
+    m_OverrideState: 1
+    m_Value: 32
+  EnableDither:
+    m_OverrideState: 1
+    m_Value: 1
+  DitherMode:
+    m_OverrideState: 1
+    m_Value: 2
+  DitherPattern:
+    m_OverrideState: 1
+    m_Value: 1
+  DitherDisplayMode:
+    m_OverrideState: 1
+    m_Value: 0
+  DitherReferenceRes:
+    m_OverrideState: 1
+    m_Value: {x: 1920, y: 1080}
+  DitherScale:
+    m_OverrideState: 1
+    m_Value: 0.2
+  DitherThreshold:
+    m_OverrideState: 1
+    m_Value: 0.1
+  EnableColorPalette:
+    m_OverrideState: 1
+    m_Value: 0
+  PreserveLighting:
+    m_OverrideState: 1
+    m_Value: 0
+  NormalizeLuminanceBeforeSampling:
+    m_OverrideState: 1
+    m_Value: 0
+  PaletteAsset:
+    m_OverrideState: 1
+    m_Value: {fileID: 0}
+  EnableFog:
+    m_OverrideState: 1
+    m_Value: 0
+  IgnoreSkybox:
+    m_OverrideState: 1
+    m_Value: 0
+  FogColor:
+    m_OverrideState: 1
+    m_Value: {r: 0, g: 0, b: 0, a: 1}
+  FogDensity:
+    m_OverrideState: 1
+    m_Value: 1
+  FogNoiseStrength:
+    m_OverrideState: 1
+    m_Value: 0.1
+  FogEdgeSmoothness:
+    m_OverrideState: 1
+    m_Value: 0.5
+  FogNoiseScale:
+    m_OverrideState: 1
+    m_Value: 0.5
+  FogNoiseStart:
+    m_OverrideState: 1
+    m_Value: 0.7
+--- !u!114 &3605616060213604793
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32eb3b8fb939d9b41b04b5621e6d36dd, type: 3}
+  m_Name: Fog
+  m_EditorClassIdentifier: 
+  active: 1
+  fogDensity:
+    m_OverrideState: 1
+    m_Value: 1
+  fogDistance:
+    m_OverrideState: 1
+    m_Value: 10
+  fogColor:
+    m_OverrideState: 1
+    m_Value: {r: 1, g: 1, b: 1, a: 1}
+  ambientColor:
+    m_OverrideState: 1
+    m_Value: {r: 0.1, g: 0.1, b: 0.1, a: 0.1}
+  fogNear:
+    m_OverrideState: 1
+    m_Value: 1
+  fogFar:
+    m_OverrideState: 1
+    m_Value: 100
+  fogAltScale:
+    m_OverrideState: 1
+    m_Value: 10
+  fogThinning:
+    m_OverrideState: 1
+    m_Value: 100
+  noiseScale:
+    m_OverrideState: 1
+    m_Value: 100
+  noiseStrength:
+    m_OverrideState: 1
+    m_Value: 0.05
 --- !u!114 &3959858460715838825
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -787,7 +1245,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c01700fd266d6914ababb731e09af2eb, type: 3}
   m_Name: DepthOfField
   m_EditorClassIdentifier: 
-  active: 1
+  active: 0
   mode:
     m_OverrideState: 1
     m_Value: 0
@@ -811,7 +1269,7 @@ MonoBehaviour:
     m_Value: 5.6
   focalLength:
     m_OverrideState: 1
-    m_Value: 50
+    m_Value: 1
   bladeCount:
     m_OverrideState: 1
     m_Value: 5
@@ -881,16 +1339,16 @@ MonoBehaviour:
   active: 1
   color:
     m_OverrideState: 1
-    m_Value: {r: 1, g: 0, b: 0, a: 1}
+    m_Value: {r: 0, g: 0, b: 0, a: 1}
   center:
     m_OverrideState: 1
     m_Value: {x: 0.5, y: 0.5}
   intensity:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 0.282
   smoothness:
     m_OverrideState: 1
-    m_Value: 0.108
+    m_Value: 1
   rounded:
     m_OverrideState: 1
     m_Value: 0
@@ -909,7 +1367,7 @@ MonoBehaviour:
   active: 1
   intensity:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: -0.53
   xMultiplier:
     m_OverrideState: 1
     m_Value: 1
@@ -934,10 +1392,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cdfbdbb87d3286943a057f7791b43141, type: 3}
   m_Name: ChannelMixer
   m_EditorClassIdentifier: 
-  active: 0
+  active: 1
   redOutRedIn:
     m_OverrideState: 1
-    m_Value: 23
+    m_Value: 100
   redOutGreenIn:
     m_OverrideState: 1
     m_Value: 0
