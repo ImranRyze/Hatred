@@ -7,7 +7,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Lighter
+  m_Name: Lantern
   m_Shader: {fileID: -6465566751694194690, guid: 2668c7952a46ee1419e6d867b9bdd3dc, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
@@ -18,16 +18,15 @@ Material:
   - _TEXTURESAMPLEMODE_POINT
   - _VERTEXJITTERMODE_VIEW_SPACE
   m_InvalidKeywords:
-  - _Cull_BACK
-  - _FLIPBOOKBLENDING_OFF
-  - _VERTEXJITTERMODE_VIEW
-  m_LightmapFlags: 0
+  - _EMISSION
+  m_LightmapFlags: 6
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: 2000
   stringTagMap:
     RenderType: Opaque
-  disabledShaderPasses: []
+  disabledShaderPasses:
+  - MOTIONVECTORS
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
@@ -65,7 +64,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 2800000, guid: 4a6daa08b3e887c4ab808201c9b6a69d, type: 3}
+        m_Texture: {fileID: 2800000, guid: 5f9028257a204e84382c062f6b3d3814, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:
@@ -108,7 +107,7 @@ Material:
     m_Floats:
     - _AddPrecomputedVelocity: 0
     - _AffineMapIntensity: 1
-    - _AffineWrapStrength: 1
+    - _AffineWrapStrength: 0.491
     - _AlphaClip: 0
     - _AlphaClipThreshold: 0
     - _AlphaToMask: 0
@@ -143,7 +142,7 @@ Material:
     - _EnableAffineTextureMapping: 1
     - _EnableDithering: 0
     - _EnableShadows: 0
-    - _EnableTextureDownsampling: 0
+    - _EnableTextureDownsampling: 1
     - _EnvironmentReflections: 1
     - _FlatShading: 0
     - _FlipbookBlending: 0
@@ -167,10 +166,10 @@ Material:
     - _ReceiveShadows: 1
     - _SHADINGMETHOD: 0
     - _SaturationMultiplier: 1
-    - _ShadowDistCutoff: 100
-    - _ShadowOffset: 0.01
+    - _ShadowDistCutoff: 50
+    - _ShadowOffset: 0.05
     - _Shininess: 0
-    - _Smoothness: 0.369
+    - _Smoothness: 0.5
     - _SmoothnessSource: 0
     - _SmoothnessTextureChannel: 0
     - _SoftParticlesEnabled: 0
@@ -201,7 +200,7 @@ Material:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
     - _BaseColorAddSubDiff: {r: 0, g: 0, b: 0, a: 0}
     - _CameraFadeParams: {r: 0, g: Infinity, b: 0, a: 0}
-    - _Color: {r: 0.20754716, g: 0.20754716, b: 0.20754716, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _ColorAddSubDiff: {r: -1, g: 0, b: 0, a: 0}
     - _CubemapColor: {r: 0, g: 0, b: 0, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
@@ -209,7 +208,7 @@ Material:
     - _ShadowTint: {r: 0, g: 0, b: 0, a: 1}
     - _SoftParticleFadeParams: {r: 0, g: 0, b: 0, a: 0}
     - _SpecColor: {r: 0.19999993, g: 0.19999993, b: 0.19999993, a: 0.5}
-    - _SpecularColor: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecularColor: {r: 1, g: 1, b: 1, a: 1}
     - _Tiling: {r: 1, g: 1, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
