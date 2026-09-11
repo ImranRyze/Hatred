@@ -154,7 +154,7 @@ Material:
     - _HueShift: 0
     - _LIGHTINGMETHOD: 3
     - _LightingEnabled: 0
-    - _LightnessMultiplier: 0.082
+    - _LightnessMultiplier: 0.044
     - _Metallic: 0
     - _Metalness: 0
     - _Mode: 0
