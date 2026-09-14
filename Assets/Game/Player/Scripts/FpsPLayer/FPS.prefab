@@ -1146,7 +1146,7 @@ MonoBehaviour:
   walkSpeed: 4
   sprintSpeed: 7
   jumpForce: 1.5
-  gravity: -9.81
+  gravity: -40
   mouseSensitivity: 614.6
   cameraTransform: {fileID: 7836971521702366560}
   walkBobSpeed: 14
@@ -1157,7 +1157,7 @@ MonoBehaviour:
   staminaDrain: 25
   staminaRegen: 20
   jumpStaminaCost: 10
-  jumpUsesStamina: 1
+  jumpUsesStamina: 0
   interactRange: 3
   interactKey: 101
 --- !u!114 &8479459240092107494
@@ -2126,9 +2126,9 @@ Light:
   m_Enabled: 1
   serializedVersion: 11
   m_Type: 2
-  m_Color: {r: 1, g: 0.8221855, b: 0.5330188, a: 1}
+  m_Color: {r: 1, g: 0.72858274, b: 0.38039216, a: 1}
   m_Intensity: 2
-  m_Range: 10
+  m_Range: 40
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize: 10
