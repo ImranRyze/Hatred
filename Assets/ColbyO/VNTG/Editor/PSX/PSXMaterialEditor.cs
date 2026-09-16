@@ -384,12 +384,6 @@ public class PSXMaterialEditor : ShaderGUI
         {
             if (isLit && targetMat.shader != null && targetMat.shader.name != _decalShaderName)
             {
-#if !UNITY_6000_3_OR_NEWER
-                if (_shadingMode != null && _shadingMode.floatValue == 1.0f) 
-                {
-                    EditorGUILayout.HelpBox("Warning: Flat Shading is not supported in Unity 6.2 or lower.", MessageType.Warning);
-                }
-#endif
                 VNTGEditorGUIUtils.DrawEnumToolbar<PSXShadingMode>(materialEditor, _shadingMode, "Shading Mode", _shadingOptions);
             }
 
@@ -605,7 +599,8 @@ public class PSXMaterialEditor : ShaderGUI
     {
         materialEditor.RegisterPropertyChangeUndo("Flat Gradient Skybox Properties");
 
-
+        if (_flatGradientTopColor != null) _flatGradientTopColor.colorValue = Color.lightSkyBlue;
+        if (_flatGradientBottomColor != null) _flatGradientBottomColor.colorValue = Color.orangeRed;
         if (_flatGradientTopAngle != null) _flatGradientTopAngle.floatValue = 45.0f;
         if (_flatGradientBottomAngle != null) _flatGradientBottomAngle.floatValue = -15.0f;
 
