@@ -89,6 +89,18 @@ public class SimpleController : MonoBehaviour
                 door.Interact();
             }
 
+            DrawerChestOpen drawer = hit.collider.GetComponent<DrawerChestOpen>();
+            if (drawer != null)
+            {
+                drawer.Interact();
+            }
+
+            DrawerChestNone drawernoitem = hit.collider.GetComponent<DrawerChestNone>();
+            if (drawernoitem != null)
+            {
+                drawernoitem.Interact();
+            }
+
             MirrorInteraction mirror = hit.collider.GetComponent<MirrorInteraction>();
             if (mirror != null)
             {
