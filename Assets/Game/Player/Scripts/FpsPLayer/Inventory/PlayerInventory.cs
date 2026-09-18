@@ -98,6 +98,23 @@ public class PlayerInventory : MonoBehaviour
                 }
             }
             // --- NEW CODE END ---
+            LockedDoorSystem key = hit.transform.GetComponent<LockedDoorSystem>();
+            if (key != null)
+            {
+                ItemData currentlyHeld = slots[currentSlotIndex];
+                if (currentlyHeld != null)
+                {
+                    bool success = key.TryPlaceCube(currentlyHeld);
+                    if (success)
+                    {
+                        // Remove item from inventory if placement worked
+                        slots[currentSlotIndex] = null;
+                        if (currentInHandItem != null) Destroy(currentInHandItem);
+                        UpdateUI();
+                        return; // Exit so we don't try to "pickup" the frame
+                    }
+                }
+            }
 
             // 2. Existing Pickup Logic
             ItemPickup pickup = hit.transform.GetComponent<ItemPickup>();

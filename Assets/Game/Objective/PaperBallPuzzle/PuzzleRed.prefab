@@ -103,7 +103,7 @@ GameObject:
   - component: {fileID: 5226529198006523838}
   - component: {fileID: 8980581965000072312}
   - component: {fileID: 5115259951367581076}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: MatchRedView (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -194,7 +194,7 @@ GameObject:
   - component: {fileID: 2663601497406717236}
   - component: {fileID: 848810842583763023}
   - component: {fileID: 5567827453903677584}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: MatchRedView (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -375,7 +375,7 @@ GameObject:
   - component: {fileID: 5209734554439076604}
   - component: {fileID: 2538043147120500422}
   - component: {fileID: 4455738238201522109}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: MatchRedView
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -466,7 +466,7 @@ GameObject:
   - component: {fileID: 8128709952971669507}
   - component: {fileID: 9073072697171992690}
   - component: {fileID: 515540373842265794}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: MatchRedView (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -631,6 +631,6 @@ MonoBehaviour:
   - cubeItemName: RedMatch
     visualCube: {fileID: 8056930188242250775}
     isPlaced: 0
-  cubesPlaced: 0
+  cubesPlaced: 2
   matchAnimator: {fileID: 0}
   animationTrigger: Start
