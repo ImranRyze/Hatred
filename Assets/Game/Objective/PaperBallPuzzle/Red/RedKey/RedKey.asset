@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccf9d52b9a883aa45b28f778d4f98be6, type: 3}
+  m_Name: RedKey
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: RedKey
+  icon: {fileID: 0}
+  worldPrefab: {fileID: 1012749851922375921, guid: 7da1f55221710124394328571f757075, type: 3}
+  viewPrefab: {fileID: 8038714632176170476, guid: 70352e007f984b24194c2bdf320be511, type: 3}

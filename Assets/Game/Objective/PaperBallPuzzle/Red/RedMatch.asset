@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: RedMatch
   icon: {fileID: 0}
-  worldPrefab: {fileID: 2907157611813014384, guid: f9e15e376e4fc1c408dad4fa5ca518fb, type: 3}
-  viewPrefab: {fileID: 2907157611813014384, guid: b485a123fe4b5d648a11193ad1ee72aa, type: 3}
+  worldPrefab: {fileID: 7410811652392592693, guid: cd65488f745e6014a8c930c85687dc5c, type: 3}
+  viewPrefab: {fileID: 936510038921273770, guid: fa7196f32d39ae94b97bfd8dbe88185f, type: 3}

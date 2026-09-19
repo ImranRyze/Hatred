@@ -46,7 +46,7 @@ public class MatchPuzzle : MonoBehaviour
 
         Debug.Log($"Placed cube {cubesPlaced}/7");
 
-        if (cubesPlaced >= 7)
+        if (cubesPlaced >= 4)
         {
             FinishPuzzle();
         }

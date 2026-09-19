@@ -4,7 +4,7 @@ public class DrawerChestOpen : MonoBehaviour
 {
     private Animator anim;
     public GameObject item;
-
+    private Collider doorCollider;
     private bool OpenDrawer = false;
 
     [SerializeField] private string openParameter = "OpenDrawer";
@@ -13,7 +13,7 @@ public class DrawerChestOpen : MonoBehaviour
     {
         anim = GetComponent<Animator>();
         item.SetActive(false);
-
+        doorCollider = GetComponent<Collider>();
     }
 
     public void Interact()
@@ -31,6 +31,7 @@ public class DrawerChestOpen : MonoBehaviour
         // 1. Open the door and DISABLE the collider
         anim.SetBool(openParameter, true);
        item.SetActive(true);
+        if (doorCollider != null) doorCollider.enabled = false;
         Debug.Log("Door Open: Collider Disabled");
 
         // 2. Wait for 3 seconds
@@ -42,7 +43,7 @@ public class DrawerChestOpen : MonoBehaviour
         yield return new WaitForSeconds(0.5f);
 
         // 4. Re-enable the collider
-
+        if (doorCollider != null) doorCollider.enabled = true;
 
         OpenDrawer = false;
         Debug.Log("Door Closed: Collider Enabled");
