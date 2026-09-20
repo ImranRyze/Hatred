@@ -15,7 +15,7 @@ public class PuzzleFrame : MonoBehaviour
     public int cubesPlaced = 0;
 
     [Header("End Events")]
-    public GameObject enemyAI;           // Drag your Enemy object here
+
     public Animator frameAnimator;       // Drag the Animator you want to play
     public string animationTrigger = "Start";
 
@@ -46,7 +46,7 @@ public class PuzzleFrame : MonoBehaviour
 
         Debug.Log($"Placed cube {cubesPlaced}/7");
 
-        if (cubesPlaced >= 7)
+        if (cubesPlaced >= 6)
         {
             FinishPuzzle();
         }
@@ -56,9 +56,7 @@ public class PuzzleFrame : MonoBehaviour
     {
         Debug.Log("Puzzle Complete!");
 
-        // Despawn Enemy
-        if (enemyAI != null)
-            Destroy(enemyAI);
+
 
         // Start Animation
         if (frameAnimator != null)
