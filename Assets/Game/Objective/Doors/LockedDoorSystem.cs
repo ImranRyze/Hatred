@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class LockedDoorSystem : MonoBehaviour
 {
+    private Collider lockdoorCollider;
     [System.Serializable]
     public class KeySlot
     {
@@ -18,6 +19,13 @@ public class LockedDoorSystem : MonoBehaviour
 
     public Animator matchAnimator;       // Drag the Animator you want to play
     public string animationTrigger = "Start";
+
+    void Start()
+    {
+        
+        lockdoorCollider = GetComponent<Collider>();
+
+    }
 
     // This function will be called by your PlayerInventory script
     public bool TryPlaceCube(ItemData heldItem)
@@ -46,7 +54,7 @@ public class LockedDoorSystem : MonoBehaviour
 
         Debug.Log($"Placed cube {cubesPlaced}/7");
 
-        if (cubesPlaced >= 7)
+        if (cubesPlaced >= 1)
         {
             FinishPuzzle();
         }
@@ -60,5 +68,6 @@ public class LockedDoorSystem : MonoBehaviour
         // Start Animation
         if (matchAnimator != null)
             matchAnimator.SetTrigger(animationTrigger);
+        if (lockdoorCollider != null) lockdoorCollider.enabled = false;
     }
 }
