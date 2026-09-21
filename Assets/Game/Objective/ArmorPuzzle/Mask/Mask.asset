@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ccf9d52b9a883aa45b28f778d4f98be6, type: 3}
   m_Name: Mask
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  itemName: 
+  itemName: Mask
   icon: {fileID: 0}
-  worldPrefab: {fileID: 0}
-  viewPrefab: {fileID: 0}
+  worldPrefab: {fileID: 7579220714690917462, guid: c5dd4acf1887f9444bf6e5aac3f04c5d, type: 3}
+  viewPrefab: {fileID: 3630042049091193521, guid: 820218cf677d1f4439e6127c49770609, type: 3}

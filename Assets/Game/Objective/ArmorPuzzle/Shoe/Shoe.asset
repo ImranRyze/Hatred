@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ccf9d52b9a883aa45b28f778d4f98be6, type: 3}
   m_Name: Shoe
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  itemName: 
+  itemName: Shoe
   icon: {fileID: 0}
-  worldPrefab: {fileID: 0}
-  viewPrefab: {fileID: 0}
+  worldPrefab: {fileID: 1342975432196584756, guid: 2329949402629c743978a264484f6668, type: 3}
+  viewPrefab: {fileID: 5571183432548447644, guid: bb5c345536ce78948b90131af1303fab, type: 3}

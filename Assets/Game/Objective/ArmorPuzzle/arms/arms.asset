@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ccf9d52b9a883aa45b28f778d4f98be6, type: 3}
-  m_Name: arms
+  m_Name: Arms
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  itemName: 
+  itemName: Arms
   icon: {fileID: 0}
-  worldPrefab: {fileID: 0}
-  viewPrefab: {fileID: 0}
+  worldPrefab: {fileID: 2586055007273151325, guid: 2ab332c56f1a79c44aa7182d51d8671a, type: 3}
+  viewPrefab: {fileID: 2964738805030909082, guid: 2218cceeb2fbd404db985b1aa80856c8, type: 3}
