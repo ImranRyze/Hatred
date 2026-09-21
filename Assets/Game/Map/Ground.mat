@@ -16,7 +16,7 @@ Material:
   - _LIGHTINGMETHOD_VERTEX_LIT
   - _SHADINGMETHOD_DEFAULT
   - _TEXTURESAMPLEMODE_POINT
-  - _VERTEXJITTERMODE_VIEW_SPACE
+  - _VERTEXJITTERMODE_DISABLED
   m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
@@ -149,7 +149,7 @@ Material:
     - _UsePalette: 0
     - _UseSpecular: 0
     - _UseVertexColor: 0
-    - _VERTEXJITTERMODE: 1
+    - _VERTEXJITTERMODE: 0
     - _VertexPrecision: 32
     - _WorkflowMode: 1
     - _ZTest: 4
