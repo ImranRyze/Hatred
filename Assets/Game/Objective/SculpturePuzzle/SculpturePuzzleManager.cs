@@ -6,14 +6,21 @@ using UnityEngine;
 /// Put this on an empty GameObject in your scene (e.g. "PatternManager").
 /// Define the correct press order in the Inspector via correctPattern
 /// (use the same IDs you assigned to each PatternButton).
-/// Entering the pattern in reverse triggers a separate "reverse" outcome.
+///
+/// Direction is locked on the FIRST press:
+///   - First press == correctPattern[0]        -> Forward attempt
+///   - First press == correctPattern[last]      -> Reverse attempt
+///   - Anything else on the first press         -> immediate fail/reset
+/// Once a direction is locked, every subsequent press must continue
+/// that exact sequence. Any mismatch resets progress AND the locked
+/// direction, so the next press re-decides forward/reverse from scratch.
 /// </summary>
 public class SculpturePuzzleManager : MonoBehaviour
 {
     public static SculpturePuzzleManager Instancee { get; private set; }
 
     [Header("Pattern Setup")]
-    [Tooltip("The correct order of button IDs, e.g. 2, 0, 4, 1, 3")]
+    [Tooltip("The correct order of button IDs, e.g. 0, 1, 2, 3, 4, 5, 6")]
     public List<int> correctPattern = new List<int> { 2, 0, 4, 1, 3 };
 
     [Header("On Success (Forward)")]
@@ -57,6 +64,10 @@ public class SculpturePuzzleManager : MonoBehaviour
     private Coroutine resetRoutine;
     private bool solved = false;
 
+    // NEW: tracks which sequence the current attempt is locked into
+    private enum Direction { None, Forward, Reverse }
+    private Direction currentDirection = Direction.None;
+
     private void Awake()
     {
         // Simple singleton so buttons can find this manager easily
@@ -88,30 +99,51 @@ public class SculpturePuzzleManager : MonoBehaviour
         if (solved) return; // ignore input once puzzle is already solved
 
         int nextIndex = currentInput.Count;
+        bool matches;
 
-        bool matchesForward = nextIndex < correctPattern.Count &&
-                               correctPattern[nextIndex] == SculpbuttonId;
-        bool matchesReverse = nextIndex < correctPatternReversed.Count &&
-                               correctPatternReversed[nextIndex] == SculpbuttonId;
+        if (currentDirection == Direction.None)
+        {
+            // First press of this attempt: decide (and lock) the direction here.
+            if (correctPattern.Count > 0 && correctPattern[0] == SculpbuttonId)
+            {
+                currentDirection = Direction.Forward;
+                matches = true;
+            }
+            else if (correctPatternReversed.Count > 0 && correctPatternReversed[0] == SculpbuttonId)
+            {
+                currentDirection = Direction.Reverse;
+                matches = true;
+            }
+            else
+            {
+                matches = false;
+            }
+        }
+        else
+        {
+            // Direction already locked: only that exact sequence counts from here on.
+            List<int> activeSequence = currentDirection == Direction.Forward
+                ? correctPattern
+                : correctPatternReversed;
 
-        // A press only counts as "correct so far" if it keeps at least one
-        // of the two sequences (forward or reverse) alive.
-        if (matchesForward || matchesReverse)
+            matches = nextIndex < activeSequence.Count &&
+                       activeSequence[nextIndex] == SculpbuttonId;
+        }
+
+        if (matches)
         {
             currentInput.Add(SculpbuttonId);
             source?.ShowFeedback(true);
 
             RestartResetTimer();
 
-            // Only declare a winner once the input stops being ambiguous,
-            // i.e. it no longer matches the other sequence.
-            if (currentInput.Count == correctPattern.Count && matchesForward)
+            List<int> targetSequence = currentDirection == Direction.Forward
+                ? correctPattern
+                : correctPatternReversed;
+
+            if (currentInput.Count == targetSequence.Count)
             {
-                Solve(forward: true);
-            }
-            else if (currentInput.Count == correctPatternReversed.Count && matchesReverse)
-            {
-                Solve(forward: false);
+                Solve(forward: currentDirection == Direction.Forward);
             }
         }
         else
@@ -171,6 +203,7 @@ public class SculpturePuzzleManager : MonoBehaviour
             PlaySound(resetSound);
         }
         currentInput.Clear();
+        currentDirection = Direction.None; // NEW: unlock direction so next press re-decides it
         if (resetRoutine != null) StopCoroutine(resetRoutine);
     }
 
@@ -196,5 +229,6 @@ public class SculpturePuzzleManager : MonoBehaviour
             PlaySound(resetSound);
         }
         currentInput.Clear();
+        currentDirection = Direction.None; // NEW: also unlock on timeout reset
     }
 }
