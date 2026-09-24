@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccf9d52b9a883aa45b28f778d4f98be6, type: 3}
+  m_Name: BadEndingKey
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: BadEndingKey
+  icon: {fileID: 0}
+  worldPrefab: {fileID: 6046153568421502526, guid: 7349a581f595df7498d929c4291be3f6, type: 3}
+  viewPrefab: {fileID: 6609510122025495073, guid: 81de46ea711f4174f9d84a76dbae5bb2, type: 3}

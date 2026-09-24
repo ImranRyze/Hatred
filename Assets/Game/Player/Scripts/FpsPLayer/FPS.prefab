@@ -1249,7 +1249,7 @@ MonoBehaviour:
     m_Bits: 64
   dropPoint: {fileID: 4905723580078651842}
   slots:
-  - {fileID: 11400000, guid: c29f07c7b94a3ae4381ae34923e5b233, type: 2}
+  - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
   currentSlotIndex: 0
