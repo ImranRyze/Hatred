@@ -1187,7 +1187,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   walkSpeed: 4
   sprintSpeed: 7
-  jumpForce: 1.5
+  jumpForce: 0.4
   gravity: -40
   mouseSensitivity: 614.6
   cameraTransform: {fileID: 7836971521702366560}
@@ -1249,7 +1249,7 @@ MonoBehaviour:
     m_Bits: 64
   dropPoint: {fileID: 4905723580078651842}
   slots:
-  - {fileID: 0}
+  - {fileID: 11400000, guid: c29f07c7b94a3ae4381ae34923e5b233, type: 2}
   - {fileID: 0}
   - {fileID: 0}
   currentSlotIndex: 0
@@ -1621,13 +1621,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6589505280174899692}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: -0.364, y: -0.304, z: 0.597}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7836971521702366560}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!114 &7034237030011547804
 MonoBehaviour:
   m_ObjectHideFlags: 0

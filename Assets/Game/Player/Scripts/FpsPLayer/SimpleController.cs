@@ -111,6 +111,11 @@ public class SimpleController : MonoBehaviour
             {
                 button.ReportPress();
             }
+            SculpturePatternButton sculpbutton = hit.collider.GetComponent<SculpturePatternButton>();
+            if (sculpbutton != null)
+            {
+                sculpbutton.ReportPress();
+            }
 
             LockedDoor KeyPick = hit.collider.GetComponent<LockedDoor>();
             if (KeyPick != null)

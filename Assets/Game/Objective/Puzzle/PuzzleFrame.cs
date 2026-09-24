@@ -46,7 +46,7 @@ public class PuzzleFrame : MonoBehaviour
 
         Debug.Log($"Placed cube {cubesPlaced}/7");
 
-        if (cubesPlaced >= 6)
+        if (cubesPlaced >= 5)
         {
             FinishPuzzle();
         }
