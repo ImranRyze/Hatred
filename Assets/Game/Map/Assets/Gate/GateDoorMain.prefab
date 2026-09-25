@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 4047266549865720813}
   - component: {fileID: 3056810329515788035}
   - component: {fileID: 7131336720312207622}
+  - component: {fileID: 8026059165221960292}
   m_Layer: 0
   m_Name: GateDoor
   m_TagString: Untagged
@@ -26,13 +27,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2903511568622344125}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0, z: 0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0.13917309, w: 0.9902681}
   m_LocalPosition: {x: 0, y: 6.852223, z: 0.004787783}
   m_LocalScale: {x: 1, y: -1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2303853232765413539}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 16}
 --- !u!33 &3056810329515788035
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -92,6 +93,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!65 &8026059165221960292
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2903511568622344125}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.22815572, y: 3.460206, z: 4.2983785}
+  m_Center: {x: 0.03615976, y: 1.730047, z: 0.013486621}
 --- !u!1 &5057729500616891765
 GameObject:
   m_ObjectHideFlags: 0
@@ -103,6 +125,7 @@ GameObject:
   - component: {fileID: 5775449131400140761}
   - component: {fileID: 7229175473932777984}
   - component: {fileID: 5393973293940193276}
+  - component: {fileID: 5398464213520123733}
   m_Layer: 0
   m_Name: GateDoor (1)
   m_TagString: Untagged
@@ -118,13 +141,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5057729500616891765}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0, z: 0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0.13917309, w: 0.9902681}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2303853232765413539}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 16}
 --- !u!33 &7229175473932777984
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -184,6 +207,27 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!65 &5398464213520123733
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5057729500616891765}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.22815572, y: 3.460206, z: 4.2983785}
+  m_Center: {x: 0.03615976, y: 1.7300458, z: 0.013486621}
 --- !u!1 &7123417997421728054
 GameObject:
   m_ObjectHideFlags: 0
@@ -193,6 +237,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2303853232765413539}
+  - component: {fileID: 6888796542744023938}
+  - component: {fileID: 4314479590118838281}
   m_Layer: 0
   m_Name: GateDoorMain
   m_TagString: Untagged
@@ -208,7 +254,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7123417997421728054}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071067}
+  m_LocalRotation: {x: -0.7069834, y: 0, z: 0, w: 0.7072302}
   m_LocalPosition: {x: -11.963, y: 2.41, z: -3.12}
   m_LocalScale: {x: 1.6681414, y: -0.89999986, z: 0.8351999}
   m_ConstrainProportionsScale: 0
@@ -216,4 +262,40 @@ Transform:
   - {fileID: 4047266549865720813}
   - {fileID: 5775449131400140761}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -89.98, y: 0, z: 0}
+--- !u!65 &6888796542744023938
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7123417997421728054}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 12.305395, y: 5.4041624, z: 6.5153947}
+  m_Center: {x: 11.640309, y: -24.873945, z: -0.15874363}
+--- !u!114 &4314479590118838281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7123417997421728054}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58f6a50a5768fa240af0930c83cd475f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  audioClip: {fileID: 8300000, guid: 1f6280454d139474f9982c62e4edadd7, type: 3}
+  objectToActivate: {fileID: 0}
+  playerTag: Player

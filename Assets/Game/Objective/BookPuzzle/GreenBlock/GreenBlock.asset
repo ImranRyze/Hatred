@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccf9d52b9a883aa45b28f778d4f98be6, type: 3}
+  m_Name: GreenBlock
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: GreenBlock
+  icon: {fileID: 0}
+  worldPrefab: {fileID: 1961537744101596802, guid: fac387333fb0a99489e1c9653b8f92b2, type: 3}
+  viewPrefab: {fileID: 4794042942837767435, guid: 893f83a84f831c544a3e7faac1593525, type: 3}

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccf9d52b9a883aa45b28f778d4f98be6, type: 3}
+  m_Name: RedBlock
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: RedBlock
+  icon: {fileID: 0}
+  worldPrefab: {fileID: 3503507571022461819, guid: bfb3841025176d140a5b479995346f9f, type: 3}
+  viewPrefab: {fileID: 7477120410065146539, guid: 3bbcd236cea8bd744b6b4b116156d827, type: 3}

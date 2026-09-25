@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccf9d52b9a883aa45b28f778d4f98be6, type: 3}
+  m_Name: WhiteBlock
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: WhiteBlock
+  icon: {fileID: 0}
+  worldPrefab: {fileID: 4925982884397230395, guid: 28f02e7078242f542b61baa93ddb6a04, type: 3}
+  viewPrefab: {fileID: 5009017874788398913, guid: 0087589e58146024a82e78976f51645e, type: 3}
