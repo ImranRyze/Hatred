@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6794119969184277494}
   - component: {fileID: 2645490180566634370}
   - component: {fileID: 1670534511319792905}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: BlueBlockEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

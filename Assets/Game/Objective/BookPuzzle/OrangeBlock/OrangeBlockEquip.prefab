@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 8920430313993526325}
   - component: {fileID: 2840262404609461316}
   - component: {fileID: 7613786862829578171}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: OrangeBlockEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

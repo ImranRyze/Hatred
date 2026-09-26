@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 4811243549355617698}
   - component: {fileID: 1114172636751054168}
   - component: {fileID: 5576608647468055095}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: WhiteBlockEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

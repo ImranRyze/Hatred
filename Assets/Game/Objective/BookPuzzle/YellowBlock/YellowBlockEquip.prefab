@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 4751475603050195388}
   - component: {fileID: 7132785219112891582}
   - component: {fileID: 6402475320090545103}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: YellowBlockEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

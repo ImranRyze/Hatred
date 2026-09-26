@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 8840247447288962819}
   - component: {fileID: 5543154386873461518}
   - component: {fileID: 5219261613191989889}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: RedBlockEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

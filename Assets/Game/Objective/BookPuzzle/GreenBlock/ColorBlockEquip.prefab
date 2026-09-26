@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 4855081722075476504}
   - component: {fileID: 941939507229835080}
   - component: {fileID: 453060634786264796}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ColorBlockEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 8239692461114526222}
   - component: {fileID: 6731935067166860376}
   - component: {fileID: 89460149406981083}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: BrownBlockEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}
