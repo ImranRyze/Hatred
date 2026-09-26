@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 2661826807611650149}
   - component: {fileID: 3747509120194555781}
   - component: {fileID: 3188918967075423186}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: MatchesRedEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}
