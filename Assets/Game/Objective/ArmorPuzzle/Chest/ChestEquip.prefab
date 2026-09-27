@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 1013233539316682041}
   - component: {fileID: 5761430806406749379}
   - component: {fileID: 8572026859189615777}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ChestEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 8994212108035037995}
   - component: {fileID: 1842243833044728454}
   - component: {fileID: 3344967069735283989}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: MaskEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -29,7 +28,7 @@ public class SimpleController : MonoBehaviour
     public float staminaRegen = 20f;       // per second when not sprinting
     public float jumpStaminaCost = 10f;    // cost per jump
     public bool jumpUsesStamina = true;
-  
+
     float currentStamina;
     float yVelocity;
     float xRotation = 0f;
@@ -40,7 +39,14 @@ public class SimpleController : MonoBehaviour
     public float interactRange = 3f;
     public KeyCode interactKey = KeyCode.E;
 
-   
+    [Header("Hold Interact")]
+    [Tooltip("Button used for hold-to-interact (vents, etc). Kept separate from interactKey so E stays free for item pickup.")]
+    public KeyCode holdInteractKey = KeyCode.Mouse0;
+    [Tooltip("Reference to the player's inventory, used to check the currently equipped item against a HoldInteractable's requiredItem.")]
+    public PlayerInventory inventory;
+
+    HoldInteractable currentHoldTarget;
+    float holdProgress;
 
     void Start()
     {
@@ -60,68 +66,138 @@ public class SimpleController : MonoBehaviour
             StaminaHUD.Instance.fillAmount = currentStamina / maxStamina;
         }
 
-        if (Input.GetKeyDown(interactKey))
-        {
-            PerformRaycast();
-        }
+        HandleInteraction();
 
         Look();
         Move();
         HeadBob();
         RegenerateStamina();
     }
-    void PerformRaycast()
+
+    void HandleInteraction()
     {
-        // Create a ray from the center of the screen
-        Ray ray = new Ray(Camera.main.transform.position, Camera.main.transform.forward);
-        RaycastHit hit;
+        bool hasHit = Physics.SphereCast(
+            Camera.main.transform.position,
+            0.2f,
+            Camera.main.transform.forward,
+            out RaycastHit hit,
+            interactRange
+        );
 
-        if (Physics.SphereCast(Camera.main.transform.position, 0.2f, Camera.main.transform.forward, out hit, interactRange))
+        HoldInteractable holdTarget = hasHit ? hit.collider.GetComponentInParent<HoldInteractable>() : null;
+
+        // Looking away / lost the hit while holding -> cancel.
+        if (currentHoldTarget != null && holdTarget != currentHoldTarget)
         {
-            Debug.Log(hit.collider.name);
-    
-            Debug.DrawRay(Camera.main.transform.position, Camera.main.transform.forward, Color.green,10);
-            // Check if the object we hit has the DoorController script
-            DoorController door = hit.collider.GetComponent<DoorController>();
+            CancelHold();
+        }
 
-            if (door != null)
-            {
-                door.Interact();
-            }
+        if (holdTarget != null)
+        {
+            ItemData equipped = inventory != null ? inventory.CurrentItem : null;
+            bool canUse = holdTarget.CanUse(equipped);
 
-            DrawerChestOpen drawer = hit.collider.GetComponent<DrawerChestOpen>();
-            if (drawer != null)
+            if (!canUse)
             {
-                drawer.Interact();
+                InteractHUD.Instance?.ShowPrompt(holdTarget.wrongItemText);
+                return;
             }
 
-            DrawerChestNone drawernoitem = hit.collider.GetComponent<DrawerChestNone>();
-            if (drawernoitem != null)
+            if (Input.GetKeyDown(holdInteractKey))
             {
-                drawernoitem.Interact();
+                currentHoldTarget = holdTarget;
+                holdProgress = 0f;
+                holdTarget.NotifyStarted();
             }
 
-            MirrorInteraction mirror = hit.collider.GetComponent<MirrorInteraction>();
-            if (mirror != null)
+            if (Input.GetKey(holdInteractKey) && currentHoldTarget == holdTarget)
             {
-                mirror.Interact();
+                holdProgress += Time.deltaTime / holdTarget.holdDuration;
+                InteractHUD.Instance?.ShowProgress(holdTarget.promptText, Mathf.Clamp01(holdProgress));
+
+                if (holdProgress >= 1f)
+                {
+                    holdTarget.NotifyCompleted();
+                    currentHoldTarget = null;
+                    holdProgress = 0f;
+                    InteractHUD.Instance?.Hide();
+                }
             }
-            PatternButton button = hit.collider.GetComponent<PatternButton>();
-            if (button != null)
+            else if (Input.GetKeyUp(holdInteractKey) && currentHoldTarget == holdTarget)
             {
-                button.ReportPress();
+                CancelHold();
             }
-            SculpturePatternButton sculpbutton = hit.collider.GetComponent<SculpturePatternButton>();
-            if (sculpbutton != null)
+            else if (currentHoldTarget == null)
             {
-                sculpbutton.ReportPress();
+                InteractHUD.Instance?.ShowPrompt(holdTarget.promptText);
             }
 
-            LockedDoor KeyPick = hit.collider.GetComponent<LockedDoor>();
-            if (KeyPick != null)
-            {
-                KeyPick.KeyPickUp();
-            }
+            return; // don't fall through to instant-interact when looking at a hold target
+        }
+
+        InteractHUD.Instance?.Hide();
+
+        // Existing instant (single-press) interactables - unchanged, but reuses
+        // this frame's raycast instead of casting again.
+        if (Input.GetKeyDown(interactKey) && hasHit)
+        {
+            PerformInstantInteract(hit);
+        }
+    }
+
+    void CancelHold()
+    {
+        if (currentHoldTarget != null)
+            currentHoldTarget.NotifyCanceled();
+
+        currentHoldTarget = null;
+        holdProgress = 0f;
+        InteractHUD.Instance?.Hide();
+    }
+
+    void PerformInstantInteract(RaycastHit hit)
+    {
+        Debug.Log(hit.collider.name);
+        Debug.DrawRay(Camera.main.transform.position, Camera.main.transform.forward, Color.green, 10);
+
+        DoorController door = hit.collider.GetComponent<DoorController>();
+        if (door != null)
+        {
+            door.Interact();
+        }
+
+        DrawerChestOpen drawer = hit.collider.GetComponent<DrawerChestOpen>();
+        if (drawer != null)
+        {
+            drawer.Interact();
+        }
+
+        DrawerChestNone drawernoitem = hit.collider.GetComponent<DrawerChestNone>();
+        if (drawernoitem != null)
+        {
+            drawernoitem.Interact();
+        }
+
+        MirrorInteraction mirror = hit.collider.GetComponent<MirrorInteraction>();
+        if (mirror != null)
+        {
+            mirror.Interact();
+        }
+        PatternButton button = hit.collider.GetComponent<PatternButton>();
+        if (button != null)
+        {
+            button.ReportPress();
+        }
+        SculpturePatternButton sculpbutton = hit.collider.GetComponent<SculpturePatternButton>();
+        if (sculpbutton != null)
+        {
+            sculpbutton.ReportPress();
+        }
+
+        LockedDoor KeyPick = hit.collider.GetComponent<LockedDoor>();
+        if (KeyPick != null)
+        {
+            KeyPick.KeyPickUp();
         }
     }
 
@@ -129,7 +205,7 @@ public class SimpleController : MonoBehaviour
     {
         bool wantsToSprint = Input.GetKey(KeyCode.LeftShift);
         bool canSprint = currentStamina > 0f;
-        
+
         float speed = (wantsToSprint && canSprint) ? sprintSpeed : walkSpeed;
 
         float x = Input.GetAxis("Horizontal");

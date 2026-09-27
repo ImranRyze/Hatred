@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 5009441799378317908}
   - component: {fileID: 3187037222502461790}
   - component: {fileID: 3511300359692178371}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: MatchesBlueEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

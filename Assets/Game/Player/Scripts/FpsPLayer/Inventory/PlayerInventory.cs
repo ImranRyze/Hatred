@@ -25,6 +25,10 @@ public class PlayerInventory : MonoBehaviour
 
     private GameObject currentInHandItem;
 
+    /// <summary>The ItemData currently equipped, or null if the active slot is empty.
+    /// Used by SimpleController to check HoldInteractable.requiredItem.</summary>
+    public ItemData CurrentItem => slots[currentSlotIndex];
+
 
 
 
@@ -35,9 +39,9 @@ public class PlayerInventory : MonoBehaviour
             Debug.Log("no slots made");
         }
 
-        
-        
-        
+
+
+
     }
     void Update()
     {
@@ -58,28 +62,28 @@ public class PlayerInventory : MonoBehaviour
         Ray ray = Camera.main.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0));
         if (Physics.Raycast(ray, out RaycastHit hit, pickupRange, pickupLayer))
         {
-        
-                // --- NEW CODE START ---
-                // 1. Check if we are looking at the Puzzle Frame
-                PuzzleFrame frame = hit.transform.GetComponent<PuzzleFrame>();
-                if (frame != null)
-                {
 
-                    // Try to place the item currently in our hand
-                    ItemData currentlyHeld = slots[currentSlotIndex];
-                    if (currentlyHeld != null)
+            // --- NEW CODE START ---
+            // 1. Check if we are looking at the Puzzle Frame
+            PuzzleFrame frame = hit.transform.GetComponent<PuzzleFrame>();
+            if (frame != null)
+            {
+
+                // Try to place the item currently in our hand
+                ItemData currentlyHeld = slots[currentSlotIndex];
+                if (currentlyHeld != null)
+                {
+                    bool success = frame.TryPlaceCube(currentlyHeld);
+                    if (success)
                     {
-                        bool success = frame.TryPlaceCube(currentlyHeld);
-                        if (success)
-                        {
-                            // Remove item from inventory if placement worked
-                            slots[currentSlotIndex] = null;
-                            if (currentInHandItem != null) Destroy(currentInHandItem);
-                            UpdateUI();
-                            return; // Exit so we don't try to "pickup" the frame
-                        }
+                        // Remove item from inventory if placement worked
+                        slots[currentSlotIndex] = null;
+                        if (currentInHandItem != null) Destroy(currentInHandItem);
+                        UpdateUI();
+                        return; // Exit so we don't try to "pickup" the frame
                     }
                 }
+            }
             MatchPuzzle match = hit.transform.GetComponent<MatchPuzzle>();
             if (match != null)
             {
@@ -118,23 +122,23 @@ public class PlayerInventory : MonoBehaviour
 
             // 2. Existing Pickup Logic
             ItemPickup pickup = hit.transform.GetComponent<ItemPickup>();
-                if (pickup != null)
+            if (pickup != null)
+            {
+                for (int i = 0; i < slots.Length; i++)
                 {
-                    for (int i = 0; i < slots.Length; i++)
+                    if (slots[i] == null)
                     {
-                        if (slots[i] == null)
-                        {
-                            slots[i] = pickup.itemData;
-                            UpdateUI();
-                            Destroy(hit.transform.gameObject);
-                            if (i == currentSlotIndex) EquipItem(i);
-                            return;
-                        }
+                        slots[i] = pickup.itemData;
+                        UpdateUI();
+                        Destroy(hit.transform.gameObject);
+                        if (i == currentSlotIndex) EquipItem(i);
+                        return;
                     }
                 }
             }
         }
-    
+    }
+
 
     void SwitchSlot(int index)
     {

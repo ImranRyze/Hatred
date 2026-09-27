@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 1841966731271882691}
   - component: {fileID: 1542000253685997501}
   - component: {fileID: 8231023161803248687}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ShoeEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

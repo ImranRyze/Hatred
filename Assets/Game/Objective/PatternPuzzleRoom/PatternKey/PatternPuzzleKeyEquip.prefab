@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6563738825863880106}
   - component: {fileID: 7812408534298420671}
   - component: {fileID: 7228174733089718449}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: PatternPuzzleKeyEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

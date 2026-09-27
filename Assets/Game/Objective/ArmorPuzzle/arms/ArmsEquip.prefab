@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3218110464943275329}
   - component: {fileID: 6947040088793523941}
   - component: {fileID: 4076146082822570018}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ArmsEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 8553284911299195744}
   - component: {fileID: 5572048226132356781}
   - component: {fileID: 6876451667751558947}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: RedKeyEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

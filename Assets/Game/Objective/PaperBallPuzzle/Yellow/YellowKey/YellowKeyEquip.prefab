@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 5543662242190116541}
   - component: {fileID: 8079299582959423953}
   - component: {fileID: 1784036381243297577}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: YellowKeyEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

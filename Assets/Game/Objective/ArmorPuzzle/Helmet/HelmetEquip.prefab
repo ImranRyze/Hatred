@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6321828211882545863}
   - component: {fileID: 5907770832044677746}
   - component: {fileID: 7562945383897319026}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: HelmetEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

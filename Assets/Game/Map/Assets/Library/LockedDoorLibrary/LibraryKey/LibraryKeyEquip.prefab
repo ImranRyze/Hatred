@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3607087204609747417}
   - component: {fileID: 8682645872542022642}
   - component: {fileID: 6538674460315743080}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: LibraryKeyEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 8319563457267884664}
   - component: {fileID: 5685584864392377095}
   - component: {fileID: 6766859916482005210}
-  m_Layer: 6
+  m_Layer: 3
   m_Name: BlueKeyEquip
   m_TagString: Untagged
   m_Icon: {fileID: 0}
