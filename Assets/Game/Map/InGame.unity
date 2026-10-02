@@ -2082,6 +2082,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DoubleDoorMain (17)
       objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3848,6 +3852,10 @@ PrefabInstance:
     - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
       propertyPath: m_Name
       value: DoubleDoorMain (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5822,6 +5830,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DoubleDoorMain (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6100,6 +6112,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: NormalDoor (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 1209022381149168837, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8383528358191819107, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
       propertyPath: m_LocalScale.x
       value: 7.172617
@@ -6327,6 +6343,10 @@ PrefabInstance:
     - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
       propertyPath: m_Name
       value: DoubleDoorMain (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -23707,7 +23727,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 886991917}
-  m_VersionIndex: 930
+  m_VersionIndex: 1404
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []
@@ -24271,6 +24291,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DoubleDoorMain (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -24425,6 +24449,10 @@ PrefabInstance:
     - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
       propertyPath: m_Name
       value: DoubleDoorMain (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -27907,6 +27935,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: NormalDoor (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1209022381149168837, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8383528358191819107, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
       propertyPath: m_LocalScale.x
       value: 6.412914
@@ -30389,6 +30421,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DoubleDoorMain (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -30496,6 +30532,10 @@ PrefabInstance:
     - target: {fileID: 1209022381149168837, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
       propertyPath: m_Name
       value: NormalDoor (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1209022381149168837, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5454532103988499638, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
       propertyPath: m_Controller
@@ -30912,6 +30952,37 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &750214193
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 750214194}
+  m_Layer: 0
+  m_Name: PatrolPoint (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 7148428337604731935, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &750214194
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 750214193}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.853, y: 0, z: -14.197}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1877160975}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &754964512
 GameObject:
@@ -32132,6 +32203,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DoubleDoorMain (21)
       objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -32192,6 +32267,10 @@ PrefabInstance:
     - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
       propertyPath: m_Name
       value: DoubleDoorMain (22)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -35408,6 +35487,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DoubleDoorMain (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -36694,6 +36777,10 @@ PrefabInstance:
     - target: {fileID: 1209022381149168837, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
       propertyPath: m_Name
       value: NormalDoor (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1209022381149168837, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8383528358191819107, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
       propertyPath: m_LocalScale.x
@@ -39870,6 +39957,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: NormalDoor (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 1209022381149168837, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8383528358191819107, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
       propertyPath: m_LocalScale.x
       value: 7.172617
@@ -42123,6 +42214,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DoubleDoorMain (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -42218,6 +42313,37 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1245212864
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1245212865}
+  m_Layer: 0
+  m_Name: PatrolPoint (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 7148428337604731935, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1245212865
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1245212864}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.43, y: 0, z: 26.06}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1877160975}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1246281908
 GameObject:
@@ -44546,6 +44672,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: NormalDoor (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 1209022381149168837, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8383528358191819107, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
       propertyPath: m_LocalScale.x
       value: 7.172617
@@ -44855,6 +44985,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DoubleDoorMain (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -45123,6 +45257,37 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1381805867}
   m_Mesh: {fileID: 3028323746595286509, guid: d250f0cf4da4c774ab227a12b2bbe698, type: 3}
+--- !u!1 &1382573594
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1382573595}
+  m_Layer: 0
+  m_Name: PatrolPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 7148428337604731935, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1382573595
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1382573594}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.71, y: 0, z: 9.27}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1877160975}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1387075249
 GameObject:
   m_ObjectHideFlags: 0
@@ -47305,6 +47470,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DoubleDoorMain (11)
       objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -48641,6 +48810,10 @@ PrefabInstance:
     - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
       propertyPath: m_Name
       value: DoubleDoorMain (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -52014,6 +52187,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DoubleDoorMain (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -53311,6 +53488,70 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0.136, y: -14.646, z: 0.53}
+--- !u!1 &1767380737
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1767380739}
+  - component: {fileID: 1767380738}
+  m_Layer: 0
+  m_Name: NavMesh Surface
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1767380738
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1767380737}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a5ac11cc976e418e8d13136b07e1f52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshSurface
+  m_SerializedVersion: 0
+  m_AgentTypeID: -1372625422
+  m_CollectObjects: 0
+  m_Size: {x: 10, y: 10, z: 10}
+  m_Center: {x: 0, y: 2, z: 0}
+  m_LayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_UseGeometry: 0
+  m_DefaultArea: 0
+  m_GenerateLinks: 0
+  m_IgnoreNavMeshAgent: 1
+  m_IgnoreNavMeshObstacle: 1
+  m_OverrideTileSize: 0
+  m_TileSize: 256
+  m_OverrideVoxelSize: 0
+  m_VoxelSize: 0.13333334
+  m_MinRegionArea: 2
+  m_NavMeshData: {fileID: 23800000, guid: 6414a2fb1506a9541a238bf63e32fe6d, type: 2}
+  m_BuildHeightMesh: 0
+--- !u!4 &1767380739
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1767380737}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.36212, y: 1.56823, z: -8.55138}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1772009157
 GameObject:
   m_ObjectHideFlags: 0
@@ -53542,6 +53783,10 @@ PrefabInstance:
     - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
       propertyPath: m_Name
       value: DoubleDoorMain (23)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -55051,20 +55296,28 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 4611103068068107034, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
+      propertyPath: maxHits
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4611103068068107034, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
       propertyPath: postProcessVolume
       value: 
       objectReference: {fileID: 271465311}
+    - target: {fileID: 4611103068068107034, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
+      propertyPath: maxVignetteIntensity
+      value: 0.99
+      objectReference: {fileID: 0}
     - target: {fileID: 4892890375212166814, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6.73
+      value: -8.23
       objectReference: {fileID: 0}
     - target: {fileID: 4892890375212166814, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 9.773
+      value: 0.78
       objectReference: {fileID: 0}
     - target: {fileID: 4892890375212166814, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -28.92
+      value: -16.08
       objectReference: {fileID: 0}
     - target: {fileID: 4892890375212166814, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -55102,11 +55355,20 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5863319777291799680, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
+      propertyPath: sprintSpeed
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
+--- !u!4 &1850395839 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4892890375212166814, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
+  m_PrefabInstance: {fileID: 1850395838}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1852437922
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -55322,6 +55584,10 @@ PrefabInstance:
     - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
       propertyPath: m_Name
       value: DoubleDoorMain (12)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -55869,6 +56135,40 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.81611556, y: 1.3626779, z: 0.20451646}
   m_Center: {x: -0.301693, y: 0.54928094, z: 0.0014489366}
+--- !u!1 &1877160974
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1877160975}
+  m_Layer: 0
+  m_Name: PatrolPointsList
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1877160975
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1877160974}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -6.6117, y: 0.85038, z: -10.28177}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1382573595}
+  - {fileID: 750214194}
+  - {fileID: 1245212865}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1878388325
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -55928,6 +56228,10 @@ PrefabInstance:
     - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
       propertyPath: m_Name
       value: DoubleDoorMain (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -56460,6 +56764,10 @@ PrefabInstance:
     - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
       propertyPath: m_Name
       value: DoubleDoorMain (18)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -57336,6 +57644,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DoubleDoorMain (24)
       objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -58009,6 +58321,79 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2045264637
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 711725178836177819, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.959778
+      objectReference: {fileID: 0}
+    - target: {fileID: 711725178836177819, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.8503837
+      objectReference: {fileID: 0}
+    - target: {fileID: 711725178836177819, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -2.2634969
+      objectReference: {fileID: 0}
+    - target: {fileID: 711725178836177819, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 711725178836177819, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 711725178836177819, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 711725178836177819, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 711725178836177819, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -0.0000033644412
+      objectReference: {fileID: 0}
+    - target: {fileID: 711725178836177819, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 711725178836177819, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6159839077734842594, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
+      propertyPath: m_Name
+      value: JealousSamurai
+      objectReference: {fileID: 0}
+    - target: {fileID: 9057161945114961808, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1850395839}
+    - target: {fileID: 9057161945114961808, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
+      propertyPath: 'patrolPoints.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1382573595}
+    - target: {fileID: 9057161945114961808, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
+      propertyPath: 'patrolPoints.Array.data[1]'
+      value: 
+      objectReference: {fileID: 750214194}
+    - target: {fileID: 9057161945114961808, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
+      propertyPath: 'patrolPoints.Array.data[2]'
+      value: 
+      objectReference: {fileID: 1245212865}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
 --- !u!1001 &2057100335
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -59441,6 +59826,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DoubleDoorMain (16)
       objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -60107,6 +60496,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DoubleDoorMain (14)
       objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -60280,6 +60673,10 @@ PrefabInstance:
     - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
       propertyPath: m_Name
       value: DoubleDoorMain (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -78537,6 +78934,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DoubleDoorMain
       objectReference: {fileID: 0}
+    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -85105,3 +85506,6 @@ SceneRoots:
   - {fileID: 4201155689944507477}
   - {fileID: 543450653549218455}
   - {fileID: 543450651618850650}
+  - {fileID: 1767380739}
+  - {fileID: 1877160975}
+  - {fileID: 2045264637}

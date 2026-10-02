@@ -25,9 +25,7 @@ public class EnemyController : MonoBehaviour
     [SerializeField] private float losePlayerTime = 3f;
     [SerializeField] private float attackRange = 1.2f;
 
-    [Header("Random Teleport")]
-    [SerializeField] private float teleportCheckInterval = 3f;
-    [SerializeField][Range(0f, 1f)] private float teleportChance = 0.3f;
+
 
     [Header("Attack Hitbox")]
     [SerializeField] private GameObject biteHitbox;
@@ -52,7 +50,7 @@ public class EnemyController : MonoBehaviour
     private void Start()
     {
         GoToNextPatrolPoint();
-        StartCoroutine(RandomTeleportRoutine());
+ 
     }
 
     private void Update()
@@ -111,51 +109,7 @@ public class EnemyController : MonoBehaviour
 
     }
 
-    private IEnumerator RandomTeleportRoutine()
-    {
-        var wait = new WaitForSeconds(teleportCheckInterval);
-
-        while (true)
-        {
-            yield return wait;
-
-            // Don't yank the monster away mid-bite.
-            if (_state == EnemyState.Attacking || _isBiting) continue;
-            if (patrolPoints.Length == 0) continue;
-
-            if (Random.value <= teleportChance)
-            {
-                TeleportToRandomPatrolPoint();
-            }
-        }
-    }
-
-    private void TeleportToRandomPatrolPoint()
-    {
-        var index = Random.Range(0, patrolPoints.Length);
-        var targetPoint = patrolPoints[index];
-
-        // Warp keeps the NavMeshAgent's internal state (path, velocity) consistent,
-        // unlike setting transform.position directly.
-        _agent.Warp(targetPoint.position);
-
-        _currentPatrolIndex = index;
-
-        // If we were mid-patrol-wait, cancel it so behaviour doesn't get stuck.
-        StopCoroutine(nameof(WaitAtPatrolPoint));
-        _isWaiting = false;
-        _agent.isStopped = false;
-
-        if (_state == EnemyState.Following)
-        {
-            _state = EnemyState.Patrolling;
-            GoToNextPatrolPoint();
-        }
-        else
-        {
-            GoToNextPatrolPoint();
-        }
-    }
+   
 
     private void StartAttack()
     {
