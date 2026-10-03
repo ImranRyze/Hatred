@@ -1721,6 +1721,7 @@ MonoBehaviour:
   viewAngle: 90
   losePlayerTime: 2
   attackRange: 1.2
+  postAttackPauseTime: 2
   biteHitbox: {fileID: 3293932737738317398}
 --- !u!195 &1650534462756619718
 NavMeshAgent:
@@ -1732,7 +1733,7 @@ NavMeshAgent:
   m_Enabled: 1
   m_AgentTypeID: -1372625422
   m_Radius: 0.83
-  m_Speed: 6
+  m_Speed: 6.5
   m_Acceleration: 50
   avoidancePriority: 50
   m_AngularSpeed: 99999

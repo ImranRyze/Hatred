@@ -6,7 +6,8 @@ public enum EnemyState
 {
     Patrolling,
     Following,
-    Attacking
+    Attacking,
+    Recovering
 }
 
 public class EnemyController : MonoBehaviour
@@ -24,7 +25,8 @@ public class EnemyController : MonoBehaviour
     [SerializeField] private float viewAngle = 90f;
     [SerializeField] private float losePlayerTime = 3f;
     [SerializeField] private float attackRange = 1.2f;
-
+    [SerializeField] private float postAttackPauseTime = 3f;
+    private float _recoverTimer;
 
 
     [Header("Attack Hitbox")]
@@ -102,6 +104,17 @@ public class EnemyController : MonoBehaviour
                 }
 
                 break;
+
+            case EnemyState.Recovering:
+                _agent.isStopped = true;
+                _recoverTimer -= Time.deltaTime;
+                if (_recoverTimer <= 0f)
+                {
+                    _agent.isStopped = false;
+                    _timeSinceLostPlayer = 0f;
+                    _state = EnemyState.Following;
+                }
+                break;
         }
 
 
@@ -133,7 +146,9 @@ public class EnemyController : MonoBehaviour
     private void OnBiteAnimationEnd()
     {
         _isBiting = false;
-
+        _recoverTimer = postAttackPauseTime;
+        _agent.isStopped = true;
+        _state = EnemyState.Recovering;
     }
     private void OnBiteHit()
     {
