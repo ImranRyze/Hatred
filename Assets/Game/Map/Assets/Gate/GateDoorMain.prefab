@@ -282,8 +282,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 12.305395, y: 5.4041624, z: 6.5153947}
-  m_Center: {x: 11.640309, y: -24.873945, z: -0.15874363}
+  m_Size: {x: 1.7438413, y: 4.9573445, z: 6.5153947}
+  m_Center: {x: 15.519986, y: 22.276615, z: -0.15874362}
 --- !u!114 &4314479590118838281
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -298,4 +298,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   audioClip: {fileID: 8300000, guid: 1f6280454d139474f9982c62e4edadd7, type: 3}
   objectToActivate: {fileID: 0}
+  monsterToActivate: {fileID: 0}
   playerTag: Player

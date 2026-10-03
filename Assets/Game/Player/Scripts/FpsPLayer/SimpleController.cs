@@ -66,6 +66,7 @@ public class SimpleController : MonoBehaviour
             StaminaHUD.Instance.fillAmount = currentStamina / maxStamina;
         }
 
+
         HandleInteraction();
 
         Look();

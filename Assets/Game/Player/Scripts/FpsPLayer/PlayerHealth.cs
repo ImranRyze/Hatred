@@ -13,7 +13,7 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] private Volume postProcessVolume;
     [SerializeField] private float maxVignetteIntensity = 0.5f;
     private Vignette _vignette;
-
+    public AudioSource DamageSound;
     private void Awake()
     {
         _currentHits = maxHits;
@@ -32,6 +32,7 @@ public class PlayerHealth : MonoBehaviour
 
     public void TakeDamage(int damage)
     {
+        DamageSound.Play();
         _currentHits -= damage;
         UpdateVignette();
 
