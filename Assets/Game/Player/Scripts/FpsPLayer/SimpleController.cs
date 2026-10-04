@@ -200,6 +200,11 @@ public class SimpleController : MonoBehaviour
         {
             KeyPick.KeyPickUp();
         }
+        PaperInteract imageInteract = hit.collider.GetComponent<PaperInteract>();
+        if (imageInteract != null)
+        {
+            imageInteract.Interact();
+        }
     }
 
     void Move()

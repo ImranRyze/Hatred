@@ -127,6 +127,7 @@ GameObject:
   - component: {fileID: 9089698415130244380}
   - component: {fileID: 3907470463525155332}
   - component: {fileID: 7729644574904084005}
+  - component: {fileID: 4385338687748810359}
   m_Layer: 6
   m_Name: Drawer
   m_TagString: Untagged
@@ -143,7 +144,7 @@ Transform:
   m_GameObject: {fileID: 3790396547530794802}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: -0.20418507, y: 2.380643, z: 0}
+  m_LocalPosition: {x: -1.51, y: 2.53, z: 0}
   m_LocalScale: {x: 1, y: 1.0400985, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -240,6 +241,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
+  OpenDrawerSound: {fileID: 4385338687748810359}
   openParameter: OpenDrawer
 --- !u!65 &7729644574904084005
 BoxCollider:
@@ -262,6 +264,103 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.3248293, y: 3.6640246, z: 1.4050643}
   m_Center: {x: -0.16241856, y: -0.000000889569, z: 0.11350329}
+--- !u!82 &4385338687748810359
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396547530794802}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 9f458bd8af949514799a17286f5cdd91, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 0.1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 10
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &5504519564108405665
 GameObject:
   m_ObjectHideFlags: 0
@@ -310,6 +409,7 @@ GameObject:
   - component: {fileID: 1568390203791783818}
   - component: {fileID: 2586644417847788000}
   - component: {fileID: 788096735050914311}
+  - component: {fileID: 7992161562436278578}
   m_Layer: 6
   m_Name: Drawer1
   m_TagString: Untagged
@@ -326,7 +426,7 @@ Transform:
   m_GameObject: {fileID: 8957198189321942318}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: -0.20418507, y: 0.8093457, z: 0}
+  m_LocalPosition: {x: -1.66, y: 0.96, z: 0}
   m_LocalScale: {x: 1, y: 1.0400985, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -423,6 +523,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
+  OpenDrawerSound: {fileID: 7992161562436278578}
   openParameter: OpenDrawer
 --- !u!65 &788096735050914311
 BoxCollider:
@@ -445,3 +546,100 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.5475998, y: 3.6640246, z: 1.4050643}
   m_Center: {x: -0.2738038, y: -0.00000087974433, z: 0.11350137}
+--- !u!82 &7992161562436278578
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198189321942318}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 9f458bd8af949514799a17286f5cdd91, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 0.1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 10
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

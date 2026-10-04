@@ -6,6 +6,8 @@ public class DoorController : MonoBehaviour
     private Animator anim;
     private Collider doorCollider; // Reference to the collider
     private bool isOpen = false;
+    public AudioSource opensound;
+    public AudioSource closesound;
 
     [SerializeField] private string openParameter = "isOpen";
 
@@ -31,11 +33,12 @@ public class DoorController : MonoBehaviour
         // 1. Open the door and DISABLE the collider
         anim.SetBool(openParameter, true);
         if (doorCollider != null) doorCollider.enabled = false;
+        opensound.Play();
         Debug.Log("Door Open: Collider Disabled");
 
         // 2. Wait for 3 seconds
         yield return new WaitForSeconds(3f);
-
+        closesound.Play();
         // 3. Close the door
         anim.SetBool(openParameter, false);
 

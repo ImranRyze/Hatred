@@ -30,13 +30,21 @@ public class EnemyController : MonoBehaviour
     [SerializeField] private float attackRange = 1.2f;
     [SerializeField] private float postAttackPauseTime = 3f;
     private float _recoverTimer;
+
+    [Header("Screen Effect")]
     [SerializeField] private Volume postProcessVolume;
     [SerializeField] private float maxDistortionhIntensity = -0.5f;
     private LensDistortion _distortion;
+    [SerializeField] private float maxBlurIntensity = 1f;
+    private MotionBlur _blur;
 
 
     [Header("Attack Hitbox")]
     [SerializeField] private GameObject biteHitbox;
+
+    [Header("Audio")]
+    [SerializeField] private AudioSource screamSource;
+    [SerializeField] private AudioClip screamClip;
 
 
     private NavMeshAgent _agent;
@@ -60,8 +68,20 @@ public class EnemyController : MonoBehaviour
                 _distortion.active = true;
                 _distortion.intensity.value = 0f; // Start clean
             }
+            if (postProcessVolume.profile.TryGet(out _blur))
+            {
+                _blur.active = true;
+                _blur.intensity.overrideState = true;
+                _blur.intensity.value = 0f;
+            }
         }
 
+        if (screamSource != null)
+        {
+            screamSource.clip = screamClip;
+            screamSource.loop = true;
+            screamSource.playOnAwake = false;
+        }
 
     }
 
@@ -83,6 +103,7 @@ public class EnemyController : MonoBehaviour
                 if (distanceToPlayer <= dectionRange && CanSeePlayer())
                 {
                     _state = EnemyState.Following;
+                    StartScream();
                 }
 
                 break;
@@ -104,6 +125,7 @@ public class EnemyController : MonoBehaviour
                     {
                         _state = EnemyState.Patrolling;
                         GoToClosestPatrolPoint();
+                        StopScream();
                     }
                 }
                 else
@@ -135,7 +157,9 @@ public class EnemyController : MonoBehaviour
         }
 
         UpdateDistortion();
+        UpdateBlur();
         UpdateAnimations();
+        
 
     }
 
@@ -295,6 +319,25 @@ public class EnemyController : MonoBehaviour
         _distortion.intensity.value = Mathf.Lerp(
             _distortion.intensity.value, target, Time.deltaTime);
     }
+    private void UpdateBlur()
+    {
+        if (_blur == null) return;
+
+        var target = _state == EnemyState.Patrolling ? 0f : maxBlurIntensity;
+        _blur.intensity.value = Mathf.Lerp(
+            _blur.intensity.value, target, Time.deltaTime);
+    }
+    private void StartScream()
+    {
+        if (screamSource == null || screamSource.isPlaying) return;
+        screamSource.Play();
+    }
+
+    private void StopScream()
+    {
+        if (screamSource != null) screamSource.Stop();
+    }
+
 
 }
 

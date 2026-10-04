@@ -452,6 +452,7 @@ GameObject:
   - component: {fileID: 5147094178755814498}
   - component: {fileID: 1202966285564154643}
   - component: {fileID: 5834565837256108370}
+  - component: {fileID: 8036657520329118963}
   m_Layer: 0
   m_Name: Camera
   m_TagString: MainCamera
@@ -516,7 +517,7 @@ Camera:
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2
-    m_Bits: 375
+    m_Bits: 503
   m_RenderingPath: -1
   m_TargetTexture: {fileID: 0}
   m_TargetDisplay: 0
@@ -593,6 +594,42 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4f637542ed220c6458450a0c10954438, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!328 &8036657520329118963
+VideoPlayer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1661735705754344108}
+  m_Enabled: 1
+  m_VideoClip: {fileID: 32900000, guid: 383aa14e4e81a014cbaf44dd147b0832, type: 3}
+  m_TargetCameraAlpha: 1
+  m_TargetCamera3DLayout: 0
+  m_TargetCamera: {fileID: 6581845581838475027}
+  m_TargetTexture: {fileID: 8400000, guid: 5a3da88c2161778408b5a695197f3dce, type: 2}
+  m_TimeReference: 0
+  m_TargetMaterialRenderer: {fileID: 0}
+  m_TargetMaterialProperty: <noninit>
+  m_RenderMode: 2
+  m_AspectRatio: 2
+  m_DataSource: 0
+  m_TimeUpdateMode: 2
+  m_PlaybackSpeed: 1
+  m_AudioOutputMode: 0
+  m_TargetAudioSources:
+  - {fileID: 0}
+  m_DirectAudioVolumes:
+  - 1
+  m_Url: 
+  m_EnabledAudioTracks: 01o
+  m_DirectAudioMutes: 00o
+  m_ControlledAudioTrackCount: 1
+  m_PlayOnAwake: 1
+  m_SkipOnDrop: 0
+  m_Looping: 1
+  m_WaitForFirstFrame: 0
+  m_FrameReadyEventEnabled: 0
+  m_VideoShaders: []
 --- !u!1 &2188726262855556594
 GameObject:
   m_ObjectHideFlags: 0
@@ -1754,7 +1791,7 @@ Camera:
   m_Depth: 1
   m_CullingMask:
     serializedVersion: 2
-    m_Bits: 136
+    m_Bits: 8
   m_RenderingPath: -1
   m_TargetTexture: {fileID: 8400000, guid: bcb4be8af0f6c4f4a9a152edaa01aab3, type: 2}
   m_TargetDisplay: 0
@@ -2244,8 +2281,8 @@ Canvas:
   m_Enabled: 1
   serializedVersion: 3
   m_RenderMode: 0
-  m_Camera: {fileID: 0}
-  m_PlaneDistance: 100
+  m_Camera: {fileID: 6581845581838475027}
+  m_PlaneDistance: 0
   m_PixelPerfect: 0
   m_ReceivesEvents: 1
   m_OverrideSorting: 0
@@ -2970,4 +3007,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   minIntensity: 0
-  maxIntensity: 1.5
+  maxIntensity: 2

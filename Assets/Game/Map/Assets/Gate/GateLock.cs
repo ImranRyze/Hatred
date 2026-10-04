@@ -6,6 +6,7 @@ public class GateLock : MonoBehaviour
     [SerializeField] private AudioClip audioClip;
     [SerializeField] private GameObject objectToActivate;
     [SerializeField] private GameObject monsterToActivate;
+    [SerializeField] private GameObject monsterToActivate2;
     [SerializeField] private string playerTag = "Player";
 
     private void OnTriggerEnter(Collider other)
@@ -19,6 +20,9 @@ public class GateLock : MonoBehaviour
 
         if (monsterToActivate != null)
             monsterToActivate.SetActive(true);
+
+        if (monsterToActivate2 != null)
+            monsterToActivate2.SetActive(true);
         // Play the audio clip at this position so it isn't cut off
         // when this GameObject is destroyed
         if (audioClip != null)
