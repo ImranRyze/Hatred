@@ -1,13 +1,16 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.AI;
+using UnityEngine.Rendering;
+using UnityEngine.Rendering.Universal;
 
 public enum EnemyState
 {
     Patrolling,
     Following,
     Attacking,
-    Recovering
+    Recovering,
+    Dead
 }
 
 public class EnemyController : MonoBehaviour
@@ -27,6 +30,9 @@ public class EnemyController : MonoBehaviour
     [SerializeField] private float attackRange = 1.2f;
     [SerializeField] private float postAttackPauseTime = 3f;
     private float _recoverTimer;
+    [SerializeField] private Volume postProcessVolume;
+    [SerializeField] private float maxDistortionhIntensity = -0.5f;
+    private LensDistortion _distortion;
 
 
     [Header("Attack Hitbox")]
@@ -45,6 +51,16 @@ public class EnemyController : MonoBehaviour
     {
         _agent = GetComponent<NavMeshAgent>();
         _animator = GetComponent<Animator>();
+        // In URP, we access settings using TryGet on the VolumeProfile
+        if (postProcessVolume != null && postProcessVolume.profile != null)
+        {
+            postProcessVolume.profile.TryGet(out _distortion);
+            if (_distortion != null)
+            {
+                _distortion.active = true;
+                _distortion.intensity.value = 0f; // Start clean
+            }
+        }
 
 
     }
@@ -57,6 +73,7 @@ public class EnemyController : MonoBehaviour
 
     private void Update()
     {
+        if (_state == EnemyState.Dead) return;
         var distanceToPlayer = Vector3.Distance(player.position, transform.position);
 
         switch (_state)
@@ -117,7 +134,7 @@ public class EnemyController : MonoBehaviour
                 break;
         }
 
-
+        UpdateDistortion();
         UpdateAnimations();
 
     }
@@ -251,6 +268,33 @@ public class EnemyController : MonoBehaviour
         return true;
     }
 
+    public void Die()
+    {
+        if (_state == EnemyState.Dead) return;
+
+        _state = EnemyState.Dead;
+        StopAllCoroutines();                 // stops WaitAtPatrolPoint / ActivateHitbox
+        _isBiting = false;
+        _isWaiting = false;
+        if (_distortion != null) _distortion.intensity.value = 0f;
+        if (biteHitbox != null) biteHitbox.SetActive(false);
+
+        _agent.isStopped = true;
+        _agent.velocity = Vector3.zero;
+        _agent.enabled = false;              // fully release the NavMeshAgent
+
+        _animator.SetBool(IsWalking, false);
+        _animator.SetTrigger("Die");         // optional, see note below
+    }
+
+    private void UpdateDistortion()
+    {
+        if (_distortion == null) return;
+
+        var target = _state == EnemyState.Patrolling ? 0f : maxDistortionhIntensity;
+        _distortion.intensity.value = Mathf.Lerp(
+            _distortion.intensity.value, target, Time.deltaTime);
+    }
 
 }
 
