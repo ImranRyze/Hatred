@@ -1765,7 +1765,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 61213702c4328ee4898fb11dcc98ba88, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MonsterHealth
-  maxMonsterHits: 5
+  maxMonsterHits: 1
   destroyDelay: 3000
 --- !u!136 &4086969195835781445
 CapsuleCollider:

@@ -301,6 +301,8 @@ public class EnemyController : MonoBehaviour
         _isBiting = false;
         _isWaiting = false;
         if (_distortion != null) _distortion.intensity.value = 0f;
+
+        if (_blur !=null) _blur.intensity.value = 0f;
         if (biteHitbox != null) biteHitbox.SetActive(false);
 
         _agent.isStopped = true;
