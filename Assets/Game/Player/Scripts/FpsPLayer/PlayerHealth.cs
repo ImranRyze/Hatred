@@ -1,7 +1,9 @@
 using UnityEngine;
+using UnityEngine.Playables;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 using UnityEngine.SceneManagement;
+
 
 public class PlayerHealth : MonoBehaviour
 {
@@ -9,11 +11,16 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] private int maxHits = 3;
     private int _currentHits;
 
+
+
     [Header("Post Processing Reference")]
     [SerializeField] private Volume postProcessVolume;
     [SerializeField] private float maxVignetteIntensity = 0.5f;
     private Vignette _vignette;
     public AudioSource DamageSound;
+
+    [Header("Death Cutscene")]
+    [SerializeField] private PlayableDirector GameOver;
     private void Awake()
     {
         _currentHits = maxHits;
@@ -38,7 +45,7 @@ public class PlayerHealth : MonoBehaviour
 
         if (_currentHits <= 0)
         {
-            RestartMap();
+            GameOver.Play();
         }
     }
 
@@ -53,13 +60,5 @@ public class PlayerHealth : MonoBehaviour
             _vignette.color.value = Color.red;
         }
     }
-
-    private void RestartMap()
-    {
-        if (_vignette != null) _vignette.intensity.value = 0f;
-
-        Cursor.lockState = CursorLockMode.None;
-        Cursor.visible = true;
-        SceneManager.LoadScene("Menu");
-    }
 }
+

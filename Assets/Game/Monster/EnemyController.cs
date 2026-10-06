@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.AI;
+using UnityEngine.Playables;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 
@@ -45,6 +46,8 @@ public class EnemyController : MonoBehaviour
     [Header("Audio")]
     [SerializeField] private AudioSource screamSource;
     [SerializeField] private AudioClip screamClip;
+    [Header("Death Cutscene")]
+    [SerializeField] private PlayableDirector deathCutscene;
 
 
     private NavMeshAgent _agent;
@@ -54,6 +57,7 @@ public class EnemyController : MonoBehaviour
     private bool _isWaiting;
     private float _timeSinceLostPlayer;
     private bool _isBiting;
+
 
     private void Awake()
     {
@@ -311,6 +315,7 @@ public class EnemyController : MonoBehaviour
 
         _animator.SetBool(IsWalking, false);
         _animator.SetTrigger("Die");         // optional, see note below
+        if (deathCutscene != null) deathCutscene.Play();
     }
 
     private void UpdateDistortion()
