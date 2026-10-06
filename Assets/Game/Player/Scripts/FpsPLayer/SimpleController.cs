@@ -205,6 +205,7 @@ public class SimpleController : MonoBehaviour
         {
             imageInteract.Interact();
         }
+
     }
 
     void Move()
