@@ -841,8 +841,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHitbox
   damage: 1
-  shakeDuration: 0.15
-  shakeMagnitude: 0.3
+  shakeDuration: 0.5
+  shakeMagnitude: 0.6
 --- !u!65 &1610524998765381133
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1753,7 +1753,7 @@ MonoBehaviour:
   stopAtDistance: 0.5
   dectionRange: 10
   viewAngle: 90
-  losePlayerTime: 2
+  losePlayerTime: 1.2
   attackRange: 1.2
   postAttackPauseTime: 3
   postProcessVolume: {fileID: 0}
@@ -1773,10 +1773,10 @@ NavMeshAgent:
   m_Enabled: 1
   m_AgentTypeID: -1372625422
   m_Radius: 0.83
-  m_Speed: 6.5
+  m_Speed: 6
   m_Acceleration: 50
   avoidancePriority: 50
-  m_AngularSpeed: 99999
+  m_AngularSpeed: 999999
   m_StoppingDistance: 0
   m_AutoTraverseOffMeshLink: 1
   m_AutoBraking: 1
