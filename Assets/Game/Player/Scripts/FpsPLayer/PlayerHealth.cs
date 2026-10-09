@@ -21,6 +21,8 @@ public class PlayerHealth : MonoBehaviour
 
     [Header("Death Cutscene")]
     [SerializeField] private PlayableDirector GameOver;
+
+    public bool IsFullHealth => _currentHits >= maxHits;
     private void Awake()
     {
         _currentHits = maxHits;
@@ -35,6 +37,13 @@ public class PlayerHealth : MonoBehaviour
                 _vignette.intensity.value = 0f; // Start clean
             }
         }
+    }
+    public void FullHeal()
+    {
+        if (_currentHits <= 0) return; // already dead, don't revive
+
+        _currentHits = maxHits;
+        UpdateVignette(); // vignette goes back to 0
     }
 
     public void TakeDamage(int damage)

@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Revolver : MonoBehaviour
 {
-    [SerializeField] private HitMarker hitMarker;
+
     [SerializeField] private LayerMask Enemy;
     [SerializeField] private float fireCooldown = 0.4f;
     private float nextFireTime;

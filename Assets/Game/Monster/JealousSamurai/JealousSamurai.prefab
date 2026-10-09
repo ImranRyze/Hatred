@@ -1660,7 +1660,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &711725178836177819
 Transform:
   m_ObjectHideFlags: 0
@@ -1718,19 +1718,51 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
-  patrolWaitTime: 2
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  patrolWaitTime: 0.1
   stopAtDistance: 0.5
   dectionRange: 10
   viewAngle: 90
   losePlayerTime: 2
   attackRange: 1.2
-  postAttackPauseTime: 2
+  postAttackPauseTime: 3
   postProcessVolume: {fileID: 0}
   maxDistortionhIntensity: -0.7
   maxBlurIntensity: 1
   biteHitbox: {fileID: 3293932737738317398}
   screamSource: {fileID: 9108185655885126117}
   screamClip: {fileID: 8300000, guid: 5c4caea56483b2f459e34b7179928d98, type: 3}
+  deathCutscene: {fileID: 0}
 --- !u!195 &1650534462756619718
 NavMeshAgent:
   m_ObjectHideFlags: 0

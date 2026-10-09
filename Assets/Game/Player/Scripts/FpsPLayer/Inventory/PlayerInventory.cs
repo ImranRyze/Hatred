@@ -57,6 +57,13 @@ public class PlayerInventory : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.G)) DropItem();
     }
 
+    public void ConsumeCurrentItem()
+    {
+        slots[currentSlotIndex] = null;
+        if (currentInHandItem != null) Destroy(currentInHandItem);
+        UpdateUI();
+    }
+
     void PickupItem()
     {
         Ray ray = Camera.main.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0));

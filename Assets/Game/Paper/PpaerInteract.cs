@@ -5,34 +5,38 @@ public class PaperInteract : MonoBehaviour
     [SerializeField] private GameObject imagePanel;
     [SerializeField] private KeyCode closeKey = KeyCode.E;
 
-    public static bool IsOpen { get; private set; }
+    // The paper that is currently open (null if none)
+    private static PaperInteract current;
+
+    // Other scripts can still check this (e.g. to block look/movement)
+    public static bool IsOpen => current != null;
 
     private int openedFrame = -1;
 
-    // Your PerformInstantInteract calls this
     public void Interact()
     {
-        // Pressing the interact key again while open closes it
-        if (IsOpen)
+        // Another paper is already open: ignore
+        if (current != null && current != this) return;
+
+        // This paper is open: pressing interact again closes it
+        if (current == this)
         {
             if (Time.frameCount != openedFrame) Close();
             return;
         }
 
         imagePanel.SetActive(true);
-      
-        IsOpen = true;
+        current = this;
         openedFrame = Time.frameCount;
     }
 
     private void Update()
     {
-        if (!IsOpen) return;
+        if (current != this) return;
         if (Time.frameCount == openedFrame) return;
 
         if (Input.GetKeyDown(closeKey))
         {
-            Debug.Log("Close key pressed");
             Close();
         }
     }
@@ -40,16 +44,11 @@ public class PaperInteract : MonoBehaviour
     private void Close()
     {
         imagePanel.SetActive(false);
-        
-        IsOpen = false;
+        if (current == this) current = null;
     }
 
     private void OnDisable()
     {
-        if (IsOpen)
-        {
-            
-            IsOpen = false;
-        }
+        if (current == this) current = null;
     }
 }
