@@ -32,6 +32,15 @@ public class StatueEnemyController : MonoBehaviour
     private bool _isFrozen;
     private bool _hasCaughtPlayer;
 
+
+    [Header("Audio")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip[] stepClips;
+    [SerializeField] private float stepInterval = 0.6f;
+    [SerializeField] private Vector2 pitchRange = new Vector2(0.9f, 1.1f);
+
+    private float _stepTimer;
+
     private void Awake()
     {
         _agent = GetComponent<NavMeshAgent>();
@@ -40,6 +49,7 @@ public class StatueEnemyController : MonoBehaviour
         if (animator == null) animator = GetComponentInChildren<Animator>();
         if (renderers == null || renderers.Length == 0)
             renderers = GetComponentsInChildren<Renderer>();
+        if (audioSource == null) audioSource = GetComponent<AudioSource>();
     }
 
     private void Update()
@@ -51,6 +61,7 @@ public class StatueEnemyController : MonoBehaviour
 
         // Weeping Angel rule: never moves (or acts) while observed.
         if (seen) return;
+        HandleFootsteps();
 
         var distanceToPlayer = Vector3.Distance(transform.position, playerCamera.transform.position);
 
@@ -102,6 +113,24 @@ public class StatueEnemyController : MonoBehaviour
         {
             _agent.SetDestination(hit.position);
         }
+    }
+    private void HandleFootsteps()
+    {
+        if (stepClips == null || stepClips.Length == 0 || audioSource == null) return;
+
+        // Only step while actually moving
+        if (_agent.isStopped || _agent.velocity.sqrMagnitude < 0.05f)
+        {
+            _stepTimer = 0f;
+            return;
+        }
+
+        _stepTimer -= Time.deltaTime;
+        if (_stepTimer > 0f) return;
+
+        _stepTimer = stepInterval;
+        audioSource.pitch = Random.Range(pitchRange.x, pitchRange.y);
+        audioSource.PlayOneShot(stepClips[Random.Range(0, stepClips.Length)]);
     }
 
     private bool IsSeenByPlayer()

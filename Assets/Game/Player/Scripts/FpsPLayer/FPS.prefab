@@ -1151,9 +1151,9 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 152252ed57622c744acb393af3c4ffbb, type: 3}
+  m_Resource: {fileID: 8300000, guid: 27d637f53a9aa134f95dd9ca036e53b3, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 0.615
+  m_Volume: 1
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -1676,6 +1676,7 @@ MonoBehaviour:
   postProcessVolume: {fileID: 0}
   maxVignetteIntensity: 0.99
   DamageSound: {fileID: 8872572111887579712}
+  GameOver: {fileID: 8884634976601077527}
 --- !u!114 &5801037557220119751
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1695,7 +1696,7 @@ MonoBehaviour:
     m_Bits: 64
   dropPoint: {fileID: 4905723580078651842}
   slots:
-  - {fileID: 11400000, guid: 549ade179ed894f4aa73f97526cb8389, type: 2}
+  - {fileID: 11400000, guid: e531932fa88e5854981d59aafdb866d7, type: 2}
   - {fileID: 0}
   - {fileID: 0}
   currentSlotIndex: 0
