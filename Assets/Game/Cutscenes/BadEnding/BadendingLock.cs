@@ -61,7 +61,7 @@ public class BadendingLock : MonoBehaviour
     private void FinishPuzzle()
     {
         Debug.Log("Puzzle Complete!");
-        SceneManager.LoadScene("MenuMap");
+        SceneManager.LoadScene("BadEnding");
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
 

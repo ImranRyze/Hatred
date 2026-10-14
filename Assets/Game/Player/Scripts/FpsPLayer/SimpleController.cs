@@ -4,6 +4,9 @@ using UnityEngine.UI;
 [RequireComponent(typeof(CharacterController))]
 public class SimpleController : MonoBehaviour
 {
+    private float sensitivity;
+
+
     [Header("Movement")]
     public float walkSpeed = 4f;
     public float sprintSpeed = 7f;
@@ -11,7 +14,7 @@ public class SimpleController : MonoBehaviour
     public float gravity = -9.81f;
 
     [Header("Mouse Look")]
-    public float mouseSensitivity = 100f;
+
     public Transform cameraTransform;
 
     [Header("Head Bob")]
@@ -50,6 +53,8 @@ public class SimpleController : MonoBehaviour
 
     void Start()
     {
+        ReloadSensitivity();
+
         controller = GetComponent<CharacterController>();
         cameraStartPos = cameraTransform.localPosition;
 
@@ -74,6 +79,11 @@ public class SimpleController : MonoBehaviour
         HeadBob();
         RegenerateStamina();
     }
+    public void ReloadSensitivity()
+    {
+        sensitivity = PlayerPrefs.GetFloat("Sensitivity", 100f);
+    }
+
 
     void HandleInteraction()
     {
@@ -205,6 +215,11 @@ public class SimpleController : MonoBehaviour
         {
             imageInteract.Interact();
         }
+        SculpSoundActivation SoundSculpActivate = hit.collider.GetComponent<SculpSoundActivation>();
+        if (SoundSculpActivate != null)
+        {
+            SoundSculpActivate.SoundSculpture();
+        }
 
     }
 
@@ -253,8 +268,8 @@ public class SimpleController : MonoBehaviour
 
     void Look()
     {
-        float mouseX = Input.GetAxis("Mouse X") * mouseSensitivity * Time.deltaTime;
-        float mouseY = Input.GetAxis("Mouse Y") * mouseSensitivity * Time.deltaTime;
+        float mouseX = Input.GetAxis("Mouse X") * sensitivity * Time.deltaTime;
+        float mouseY = Input.GetAxis("Mouse Y") * sensitivity * Time.deltaTime;
 
         xRotation -= mouseY;
         xRotation = Mathf.Clamp(xRotation, -90f, 90f);

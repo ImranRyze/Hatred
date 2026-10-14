@@ -5,7 +5,6 @@ public class GateLock : MonoBehaviour
     [Header("Settings")]
     [SerializeField] private AudioClip audioClip;
     [SerializeField] private GameObject objectToActivate;
-    [SerializeField] private GameObject monsterToActivate;
     [SerializeField] private GameObject monsterToActivate2;
     [SerializeField] private string playerTag = "Player";
 
@@ -18,8 +17,6 @@ public class GateLock : MonoBehaviour
         if (objectToActivate != null)
             objectToActivate.SetActive(true);
 
-        if (monsterToActivate != null)
-            monsterToActivate.SetActive(true);
 
         if (monsterToActivate2 != null)
             monsterToActivate2.SetActive(true);

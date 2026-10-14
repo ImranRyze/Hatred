@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using static TMPro.SpriteAssetUtilities.TexturePacker_JsonArray;
+[DefaultExecutionOrder(-10)]
 
 public class PlayerInventory : MonoBehaviour
 {
@@ -28,6 +29,10 @@ public class PlayerInventory : MonoBehaviour
     /// <summary>The ItemData currently equipped, or null if the active slot is empty.
     /// Used by SimpleController to check HoldInteractable.requiredItem.</summary>
     public ItemData CurrentItem => slots[currentSlotIndex];
+
+    public AudioSource InventorySound;
+    public AudioSource ItemDropSound;
+    public AudioSource ItemPickUpSound;
 
 
 
@@ -66,9 +71,11 @@ public class PlayerInventory : MonoBehaviour
 
     void PickupItem()
     {
+        
         Ray ray = Camera.main.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0));
         if (Physics.Raycast(ray, out RaycastHit hit, pickupRange, pickupLayer))
         {
+            
 
             // --- NEW CODE START ---
             // 1. Check if we are looking at the Puzzle Frame
@@ -148,6 +155,7 @@ public class PlayerInventory : MonoBehaviour
             ItemPickup pickup = hit.transform.GetComponent<ItemPickup>();
             if (pickup != null)
             {
+                ItemPickUpSound.Play();
                 for (int i = 0; i < slots.Length; i++)
                 {
                     if (slots[i] == null)
@@ -166,6 +174,7 @@ public class PlayerInventory : MonoBehaviour
 
     void SwitchSlot(int index)
     {
+        
         currentSlotIndex = index;
         UpdateUI();
         EquipItem(index);
@@ -173,12 +182,14 @@ public class PlayerInventory : MonoBehaviour
 
     void EquipItem(int index)
     {
+        
         // Destroy old item in hand
         if (currentInHandItem != null) Destroy(currentInHandItem);
 
         // Spawn new viewmodel item
         if (slots[index] != null)
         {
+            InventorySound.Play();
             currentInHandItem = Instantiate(slots[index].viewPrefab, holdParent);
             currentInHandItem.transform.localPosition = Vector3.zero;
             currentInHandItem.transform.localRotation = Quaternion.identity;
@@ -187,6 +198,7 @@ public class PlayerInventory : MonoBehaviour
 
     void DropItem()
     {
+        
         // 1. Safety check: If the current slot is empty, do nothing
         if (slots[currentSlotIndex] == null) return;
 
@@ -200,7 +212,9 @@ public class PlayerInventory : MonoBehaviour
         slots[currentSlotIndex] = null;
 
         // 5. Destroy the object currently visible in the player's hand
-        if (currentInHandItem != null) Destroy(currentInHandItem);
+        if (currentInHandItem != null) 
+            ItemDropSound.Play();
+            Destroy(currentInHandItem);
 
         // 6. Refresh the UI to hide the icon
         UpdateUI();

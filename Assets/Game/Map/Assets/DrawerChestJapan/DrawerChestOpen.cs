@@ -6,6 +6,7 @@ public class DrawerChestOpen : MonoBehaviour
     public GameObject item;
     private Collider doorCollider;
     private bool OpenDrawer = false;
+    public AudioSource OpenDrawerSound;
 
     [SerializeField] private string openParameter = "OpenDrawer";
 
@@ -27,7 +28,7 @@ public class DrawerChestOpen : MonoBehaviour
     IEnumerator OpenAndClose()
     {
         OpenDrawer = true;
-
+        OpenDrawerSound.Play();
         // 1. Open the door and DISABLE the collider
         anim.SetBool(openParameter, true);
        item.SetActive(true);
