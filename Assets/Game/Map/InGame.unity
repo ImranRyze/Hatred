@@ -3572,6 +3572,10 @@ PrefabInstance:
       value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4724120556310838595, guid: ffabbc94141bb20428f853fc31341c3f, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4724120556310838595, guid: ffabbc94141bb20428f853fc31341c3f, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -8632,7 +8636,7 @@ GameObject:
   - component: {fileID: 182420877}
   - component: {fileID: 182420876}
   - component: {fileID: 182420875}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PaperFrame (38)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17415,7 +17419,7 @@ GameObject:
   - component: {fileID: 404890333}
   - component: {fileID: 404890332}
   - component: {fileID: 404890331}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PaperFrame (35)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -45714,6 +45718,7 @@ GameObject:
   - component: {fileID: 716555423}
   - component: {fileID: 716555425}
   - component: {fileID: 716555424}
+  - component: {fileID: 716555426}
   m_Layer: 5
   m_Name: PaperImage
   m_TagString: Untagged
@@ -45778,6 +45783,30 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 716555422}
   m_CullTransparentMesh: 1
+--- !u!223 &716555426
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 716555422}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 2
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
+  m_AdditionalShaderChannelsFlag: 0
+  m_UpdateRectTransformForStandalone: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_TargetDisplay: 0
 --- !u!1 &718247749
 GameObject:
   m_ObjectHideFlags: 0
@@ -46950,7 +46979,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!320 &732129618
 PlayableDirector:
   m_ObjectHideFlags: 0
@@ -68116,7 +68145,7 @@ GameObject:
   - component: {fileID: 1254856244}
   - component: {fileID: 1254856243}
   - component: {fileID: 1254856242}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PaperFrame (36)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -68715,8 +68744,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1269703793}
   - component: {fileID: 1269703792}
-  - component: {fileID: 1269703791}
   - component: {fileID: 1269703790}
+  - component: {fileID: 1269703794}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -68741,29 +68770,6 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
---- !u!114 &1269703791
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1269703789}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
-  m_ReferencePixelsPerUnit: 100
-  m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
-  m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
-  m_PhysicalUnit: 3
-  m_FallbackScreenDPI: 96
-  m_DefaultSpriteDPI: 96
-  m_DynamicPixelsPerUnit: 1
-  m_PresetInfoIsWorld: 0
 --- !u!223 &1269703792
 Canvas:
   m_ObjectHideFlags: 0
@@ -68808,6 +68814,29 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &1269703794
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1269703789}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
+  m_UiScaleMode: 1
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 1920, y: 1080}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+  m_PresetInfoIsWorld: 0
 --- !u!1 &1270612658
 GameObject:
   m_ObjectHideFlags: 0
@@ -68818,8 +68847,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1270612662}
   - component: {fileID: 1270612661}
-  - component: {fileID: 1270612660}
   - component: {fileID: 1270612659}
+  - component: {fileID: 1270612663}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -68844,29 +68873,6 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
---- !u!114 &1270612660
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1270612658}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
-  m_ReferencePixelsPerUnit: 100
-  m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
-  m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
-  m_PhysicalUnit: 3
-  m_FallbackScreenDPI: 96
-  m_DefaultSpriteDPI: 96
-  m_DynamicPixelsPerUnit: 1
-  m_PresetInfoIsWorld: 0
 --- !u!223 &1270612661
 Canvas:
   m_ObjectHideFlags: 0
@@ -68911,6 +68917,29 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &1270612663
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1270612658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
+  m_UiScaleMode: 1
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 1920, y: 1080}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+  m_PresetInfoIsWorld: 0
 --- !u!1 &1271167914
 GameObject:
   m_ObjectHideFlags: 0
@@ -72309,7 +72338,7 @@ GameObject:
   - component: {fileID: 1333917314}
   - component: {fileID: 1333917313}
   - component: {fileID: 1333917312}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PaperFrame (39)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75161,8 +75190,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1387708847}
   - component: {fileID: 1387708846}
-  - component: {fileID: 1387708845}
   - component: {fileID: 1387708844}
+  - component: {fileID: 1387708848}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -75187,29 +75216,6 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
---- !u!114 &1387708845
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1387708843}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
-  m_ReferencePixelsPerUnit: 100
-  m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
-  m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
-  m_PhysicalUnit: 3
-  m_FallbackScreenDPI: 96
-  m_DefaultSpriteDPI: 96
-  m_DynamicPixelsPerUnit: 1
-  m_PresetInfoIsWorld: 0
 --- !u!223 &1387708846
 Canvas:
   m_ObjectHideFlags: 0
@@ -75254,6 +75260,29 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &1387708848
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1387708843}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
+  m_UiScaleMode: 1
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 1920, y: 1080}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+  m_PresetInfoIsWorld: 0
 --- !u!1 &1388687479
 GameObject:
   m_ObjectHideFlags: 0
@@ -80203,10 +80232,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -87629,7 +87658,7 @@ GameObject:
   - component: {fileID: 1628483261}
   - component: {fileID: 1628483260}
   - component: {fileID: 1628483259}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PaperFrame (41)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -96622,15 +96651,15 @@ PrefabInstance:
       objectReference: {fileID: 271465311}
     - target: {fileID: 4892890375212166814, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 6.95
+      value: 15.17
       objectReference: {fileID: 0}
     - target: {fileID: 4892890375212166814, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.527
+      value: -10.79
       objectReference: {fileID: 0}
     - target: {fileID: 4892890375212166814, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -24.414
+      value: 38.43
       objectReference: {fileID: 0}
     - target: {fileID: 4892890375212166814, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -96664,10 +96693,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: FPS
       objectReference: {fileID: 0}
-    - target: {fileID: 5801037557220119751, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
-      propertyPath: 'slots.Array.data[0]'
-      value: 
-      objectReference: {fileID: 11400000, guid: 549ade179ed894f4aa73f97526cb8389, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -96937,7 +96962,7 @@ GameObject:
   - component: {fileID: 1860079384}
   - component: {fileID: 1860079383}
   - component: {fileID: 1860079382}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PaperFrame (37)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -100780,8 +100805,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1944936734}
   - component: {fileID: 1944936733}
-  - component: {fileID: 1944936732}
   - component: {fileID: 1944936731}
+  - component: {fileID: 1944936735}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -100806,29 +100831,6 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
---- !u!114 &1944936732
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1944936730}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
-  m_ReferencePixelsPerUnit: 100
-  m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
-  m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
-  m_PhysicalUnit: 3
-  m_FallbackScreenDPI: 96
-  m_DefaultSpriteDPI: 96
-  m_DynamicPixelsPerUnit: 1
-  m_PresetInfoIsWorld: 0
 --- !u!223 &1944936733
 Canvas:
   m_ObjectHideFlags: 0
@@ -100873,6 +100875,29 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &1944936735
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1944936730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
+  m_UiScaleMode: 1
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 1920, y: 1080}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+  m_PresetInfoIsWorld: 0
 --- !u!1 &1947682023
 GameObject:
   m_ObjectHideFlags: 0
@@ -215166,10 +215191,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 931493985435430621, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
-      propertyPath: maxMonsterHits
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 6159839077734842594, guid: af8ed3ca36049cf4facc0c398dcef271, type: 3}
       propertyPath: m_Name
       value: JealousSamurai
@@ -215819,10 +215840,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -216111,7 +216132,7 @@ GameObject:
   - component: {fileID: 2060519882}
   - component: {fileID: 2060519881}
   - component: {fileID: 2060519880}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: PaperFrame (40)
   m_TagString: Untagged
   m_Icon: {fileID: 0}

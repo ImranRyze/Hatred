@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Audio;
+using UnityEngine.Rendering.Universal;
 using UnityEngine.UI;
 
 public class SettingsScript : MonoBehaviour
@@ -15,7 +16,12 @@ public class SettingsScript : MonoBehaviour
     [SerializeField] private Slider sensitivitySlider;
 
     private const string SensitivityKey = "Sensitivity";
-   
+    [SerializeField] private Toggle vhsToggle;
+    [SerializeField] private ScriptableRendererData rendererData; // your URP Renderer asset
+    [SerializeField] private string vhsFeatureName = "Vhs";
+
+    private const string VhsKey = "VHS";
+
 
     private Resolution[] resolutions;
     private List<Resolution> filteredResolutions = new List<Resolution>();
@@ -30,7 +36,7 @@ public class SettingsScript : MonoBehaviour
     {
         SetupResolutions();
         LoadSettings();
-
+        vhsToggle.onValueChanged.AddListener(SetVhs);
         volumeSlider.onValueChanged.AddListener(SetVolume);
         resolutionDropdown.onValueChanged.AddListener(SetResolution);
         fullscreenToggle.onValueChanged.AddListener(SetFullscreen);
@@ -81,6 +87,11 @@ public class SettingsScript : MonoBehaviour
 
     private void LoadSettings()
     {
+        // VHS effect
+        bool vhs = PlayerPrefs.GetInt(VhsKey, 1) == 1; // default on
+        vhsToggle.SetIsOnWithoutNotify(vhs);
+        ApplyVhs(vhs);
+
         float sens = PlayerPrefs.GetFloat(SensitivityKey, 100f);
         sensitivitySlider.SetValueWithoutNotify(sens);
         // Volume
@@ -93,8 +104,13 @@ public class SettingsScript : MonoBehaviour
         fullscreenToggle.SetIsOnWithoutNotify(fullscreen);
 
         // Resolution
-        int resIndex = PlayerPrefs.GetInt(ResolutionKey, resolutionDropdown.value);
-        resIndex = Mathf.Clamp(resIndex, 0, filteredResolutions.Count - 1);
+        // Resolution
+        int savedW = PlayerPrefs.GetInt("ResWidth", Screen.width);
+        int savedH = PlayerPrefs.GetInt("ResHeight", Screen.height);
+
+        int resIndex = filteredResolutions.FindIndex(r => r.width == savedW && r.height == savedH);
+        if (resIndex < 0) resIndex = resolutionDropdown.value; // fallback: current resolution
+
         resolutionDropdown.SetValueWithoutNotify(resIndex);
         resolutionDropdown.RefreshShownValue();
 
@@ -124,7 +140,10 @@ public class SettingsScript : MonoBehaviour
     {
         Resolution res = filteredResolutions[index];
         Screen.SetResolution(res.width, res.height, Screen.fullScreenMode);
-        PlayerPrefs.SetInt(ResolutionKey, index);
+
+        PlayerPrefs.SetInt("ResWidth", res.width);
+        PlayerPrefs.SetInt("ResHeight", res.height);
+        PlayerPrefs.Save();
     }
 
     public void SetFullscreen(bool isFullscreen)
@@ -137,6 +156,23 @@ public class SettingsScript : MonoBehaviour
     {
         QualitySettings.vSyncCount = enabled ? 1 : 0;
         PlayerPrefs.SetInt(VSyncKey, enabled ? 1 : 0);
+    }
+    public void SetVhs(bool enabled)
+    {
+        ApplyVhs(enabled);
+        PlayerPrefs.SetInt(VhsKey, enabled ? 1 : 0);
+    }
+
+    private void ApplyVhs(bool enabled)
+    {
+        foreach (var feature in rendererData.rendererFeatures)
+        {
+            if (feature != null && feature.name == vhsFeatureName)
+            {
+                feature.SetActive(enabled);
+                break;
+            }
+        }
     }
 
     private void OnDisable()
