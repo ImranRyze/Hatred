@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 3106733984697420687}
   - component: {fileID: 5454532103988499638}
   - component: {fileID: 6570650007784481031}
+  - component: {fileID: 7561569614255371553}
   m_Layer: 0
   m_Name: NormalDoor
   m_TagString: Untagged
@@ -154,6 +155,19 @@ MonoBehaviour:
   opensound: {fileID: 6803588772992612413}
   closesound: {fileID: 9209381968113221976}
   openParameter: IsOpen
+--- !u!114 &7561569614255371553
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1209022381149168837}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!1 &1515281162589145687
 GameObject:
   m_ObjectHideFlags: 0

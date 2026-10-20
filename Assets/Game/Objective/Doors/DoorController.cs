@@ -11,6 +11,7 @@ public class DoorController : MonoBehaviour
 
     [SerializeField] private string openParameter = "isOpen";
 
+
     void Start()
     {
         anim = GetComponent<Animator>();

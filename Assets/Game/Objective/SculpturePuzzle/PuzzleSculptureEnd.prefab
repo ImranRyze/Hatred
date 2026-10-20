@@ -306,7 +306,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &386273012584788460
 Transform:
   m_ObjectHideFlags: 0
@@ -398,7 +398,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &7167033762305864628
 Transform:
   m_ObjectHideFlags: 0
@@ -522,7 +522,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &3497961251008574570
 Transform:
   m_ObjectHideFlags: 0
@@ -608,7 +608,8 @@ GameObject:
   - component: {fileID: 1638037335353319695}
   - component: {fileID: 9067659348249405213}
   - component: {fileID: 2345939180903043066}
-  m_Layer: 0
+  - component: {fileID: 9190067212990821693}
+  m_Layer: 6
   m_Name: PuzzleSculptureEnd
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -655,8 +656,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3.5668259, y: 5.9660144, z: 2.4558563}
-  m_Center: {x: 0.36292273, y: 2.9636111, z: 0.110032335}
+  m_Size: {x: 1.910892, y: 5.9660144, z: 2.4558563}
+  m_Center: {x: 1.1908894, y: 2.9636111, z: 0.11003741}
 --- !u!95 &1638037335353319695
 Animator:
   serializedVersion: 7
@@ -706,7 +707,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 70f990d1f5a455f41a37ec6b87d205cf, type: 3}
+  m_Resource: {fileID: 8300000, guid: 1a4f999798a0ada4bb6973529c9d511b, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -792,3 +793,16 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9190067212990821693
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7621373353841631117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Activate

@@ -2278,7 +2278,8 @@ GameObject:
   - component: {fileID: 57126511}
   - component: {fileID: 57126510}
   - component: {fileID: 57126509}
-  m_Layer: 6
+  - component: {fileID: 57126513}
+  m_Layer: 9
   m_Name: PuzzleSculpturePaper (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2438,6 +2439,19 @@ Transform:
   - {fileID: 1718968795}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &57126513
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 57126508}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Activate
 --- !u!1 &58207278
 GameObject:
   m_ObjectHideFlags: 0
@@ -4589,8 +4603,8 @@ Transform:
   m_GameObject: {fileID: 104973776}
   serializedVersion: 2
   m_LocalRotation: {x: -0.49991274, y: 0.50008726, z: 0.49991274, w: 0.50008726}
-  m_LocalPosition: {x: 9.615, y: 3.84, z: -26.109}
-  m_LocalScale: {x: 35.949, y: 48.36896, z: 31.402285}
+  m_LocalPosition: {x: 9.615, y: 3.84, z: -25.908}
+  m_LocalScale: {x: 7.2606196, y: 48.36896, z: 31.402285}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -5359,10 +5373,11 @@ GameObject:
   - component: {fileID: 125196034}
   - component: {fileID: 125196033}
   - component: {fileID: 125196032}
-  - component: {fileID: 125196031}
   - component: {fileID: 125196030}
   - component: {fileID: 125196029}
-  m_Layer: 6
+  - component: {fileID: 125196035}
+  - component: {fileID: 125196036}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5503,20 +5518,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.5475998, y: 3.6640246, z: 1.4050643}
   m_Center: {x: -0.2738038, y: -0.00000087974433, z: 0.11350137}
---- !u!114 &125196031
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 125196027}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 125196029}
-  openParameter: OpenDrawer
 --- !u!95 &125196032
 Animator:
   serializedVersion: 7
@@ -5596,6 +5597,34 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 125196027}
   m_Mesh: {fileID: 2267812358394835646, guid: a13c9c6563714a645abe77b2b5b65650, type: 3}
+--- !u!114 &125196035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 125196027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &125196036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 125196027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 528702882}
+  OpenDrawerSound: {fileID: 125196029}
+  openParameter: OpenDrawer
 --- !u!1001 &125897811
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14875,6 +14904,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b7464c8e28251f747997dd54be4c7fa7, type: 3}
+--- !u!1 &343824437 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6114688723357946368, guid: 2a9492ccc71bb734cb0786a98e2a7fac, type: 3}
+  m_PrefabInstance: {fileID: 1557984506}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &345481829
 GameObject:
   m_ObjectHideFlags: 0
@@ -17269,8 +17303,8 @@ Transform:
   m_GameObject: {fileID: 396060508}
   serializedVersion: 2
   m_LocalRotation: {x: -0.49991274, y: 0.50008726, z: 0.49991274, w: 0.50008726}
-  m_LocalPosition: {x: -3.278, y: 8.32, z: -26.109}
-  m_LocalScale: {x: 35.949, y: 41.05327, z: 27.89083}
+  m_LocalPosition: {x: -3.278, y: 8.32, z: -25.95}
+  m_LocalScale: {x: 20.206934, y: 41.05327, z: 27.89083}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -18457,7 +18491,8 @@ GameObject:
   - component: {fileID: 415501316}
   - component: {fileID: 415501315}
   - component: {fileID: 415501314}
-  m_Layer: 6
+  - component: {fileID: 415501319}
+  m_Layer: 9
   m_Name: BookButton (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18631,6 +18666,24 @@ Transform:
   - {fileID: 1801885207}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -180, y: 0, z: -90}
+--- !u!114 &415501319
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 415501313}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Pull
+--- !u!1 &419339407 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6114688723357946368, guid: 2a9492ccc71bb734cb0786a98e2a7fac, type: 3}
+  m_PrefabInstance: {fileID: 2062014990}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &420679622
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -20441,6 +20494,11 @@ Transform:
   - {fileID: 771206680}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
+--- !u!95 &458956590 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5161706471957974758, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
+  m_PrefabInstance: {fileID: 1850395838}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &459017244
 GameObject:
   m_ObjectHideFlags: 0
@@ -37268,6 +37326,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &508206555 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3260618927593402300, guid: c0ba7c3112f60274dbb6712eaa5e18ea, type: 3}
+  m_PrefabInstance: {fileID: 1005810163}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &515442425
 GameObject:
   m_ObjectHideFlags: 0
@@ -38821,7 +38884,8 @@ GameObject:
   - component: {fileID: 553052036}
   - component: {fileID: 553052035}
   - component: {fileID: 553052034}
-  m_Layer: 6
+  - component: {fileID: 553052038}
+  m_Layer: 9
   m_Name: PuzzleSculpturePaper (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38981,6 +39045,19 @@ Transform:
   - {fileID: 346472261}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
+--- !u!114 &553052038
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 553052033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Activate
 --- !u!1 &554179514
 GameObject:
   m_ObjectHideFlags: 0
@@ -43012,8 +43089,8 @@ PrefabInstance:
       value: NormalDoor (2)
       objectReference: {fileID: 0}
     - target: {fileID: 1209022381149168837, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
-      propertyPath: m_IsActive
-      value: 1
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 8383528358191819107, guid: 9d00ce618e3ba834b946887e1ef68347, type: 3}
       propertyPath: m_LocalPosition.x
@@ -43399,7 +43476,8 @@ GameObject:
   - component: {fileID: 643981295}
   - component: {fileID: 643981294}
   - component: {fileID: 643981293}
-  m_Layer: 6
+  - component: {fileID: 643981298}
+  m_Layer: 9
   m_Name: BookButton (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43573,6 +43651,19 @@ Transform:
   - {fileID: 694184136}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -180, y: 180, z: -90}
+--- !u!114 &643981298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 643981292}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Pull
 --- !u!1 &655503011
 GameObject:
   m_ObjectHideFlags: 0
@@ -44919,8 +45010,8 @@ Transform:
   m_GameObject: {fileID: 679271252}
   serializedVersion: 2
   m_LocalRotation: {x: -0.49991274, y: 0.50008726, z: 0.49991274, w: 0.50008726}
-  m_LocalPosition: {x: -4.677, y: 3.847, z: -26.088}
-  m_LocalScale: {x: 35.949, y: 48.36896, z: 31.402285}
+  m_LocalPosition: {x: -4.677, y: 3.847, z: -25.846}
+  m_LocalScale: {x: 12.380116, y: 48.36896, z: 31.402285}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -47521,8 +47612,8 @@ PlayableDirector:
     value: {fileID: 1319459361}
   - key: {fileID: -6911030195729514734, guid: f90c38019e3532f4aa605e23e17fb270, type: 2}
     value: {fileID: 332889513}
-  - key: {fileID: -5099721479294877902, guid: f90c38019e3532f4aa605e23e17fb270, type: 2}
-    value: {fileID: 45510963}
+  - key: {fileID: -6206543724731729429, guid: f90c38019e3532f4aa605e23e17fb270, type: 2}
+    value: {fileID: 458956590}
   m_ExposedReferences:
     m_References: []
 --- !u!4 &732129619
@@ -49237,6 +49328,7 @@ GameObject:
   - component: {fileID: 776542566}
   - component: {fileID: 776542565}
   - component: {fileID: 776542564}
+  - component: {fileID: 776542568}
   m_Layer: 6
   m_Name: LockedDoorMainBlue
   m_TagString: Untagged
@@ -49324,6 +49416,19 @@ Transform:
   - {fileID: 147783124}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+--- !u!114 &776542568
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 776542563}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Locked Door
 --- !u!1001 &776613465
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -52719,7 +52824,8 @@ GameObject:
   - component: {fileID: 880982678}
   - component: {fileID: 880982677}
   - component: {fileID: 880982676}
-  m_Layer: 6
+  - component: {fileID: 880982679}
+  m_Layer: 9
   m_Name: UnlockedSecretDoor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52874,6 +52980,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &880982679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 880982669}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Missing Pieces
 --- !u!1 &882382598
 GameObject:
   m_ObjectHideFlags: 0
@@ -53681,8 +53800,8 @@ Transform:
   m_GameObject: {fileID: 898061467}
   serializedVersion: 2
   m_LocalRotation: {x: -0.49991274, y: 0.50008726, z: 0.49991274, w: 0.50008726}
-  m_LocalPosition: {x: 8.085, y: 8.412, z: -22.93}
-  m_LocalScale: {x: 25.814528, y: -56.59739, z: 31.918264}
+  m_LocalPosition: {x: 8.085, y: 8.412, z: -22.902}
+  m_LocalScale: {x: 26.570892, y: -56.59739, z: 31.918264}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -54330,8 +54449,8 @@ Transform:
   m_GameObject: {fileID: 911140506}
   serializedVersion: 2
   m_LocalRotation: {x: -0.49991274, y: 0.50008726, z: 0.49991274, w: 0.50008726}
-  m_LocalPosition: {x: -4.472, y: 8.538, z: -22.124}
-  m_LocalScale: {x: 35.949, y: 41.05327, z: 27.89083}
+  m_LocalPosition: {x: -4.472, y: 8.538, z: -22.216}
+  m_LocalScale: {x: 15.907793, y: 41.05327, z: 27.89083}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -54827,7 +54946,8 @@ GameObject:
   - component: {fileID: 924075193}
   - component: {fileID: 924075192}
   - component: {fileID: 924075191}
-  m_Layer: 6
+  - component: {fileID: 924075196}
+  m_Layer: 9
   m_Name: BookButton (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -55001,6 +55121,19 @@ Transform:
   - {fileID: 1381805868}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -180, y: 180, z: -90}
+--- !u!114 &924075196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 924075190}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Pull
 --- !u!1 &924288448
 GameObject:
   m_ObjectHideFlags: 0
@@ -55106,7 +55239,8 @@ GameObject:
   - component: {fileID: 924927678}
   - component: {fileID: 924927677}
   - component: {fileID: 924927676}
-  m_Layer: 0
+  - component: {fileID: 924927682}
+  m_Layer: 9
   m_Name: NormalDoorWithSound
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -55246,6 +55380,19 @@ Transform:
   - {fileID: 1255398573}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
+--- !u!114 &924927682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 924927675}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!1 &928596371
 GameObject:
   m_ObjectHideFlags: 0
@@ -57089,7 +57236,8 @@ GameObject:
   - component: {fileID: 995988721}
   - component: {fileID: 995988720}
   - component: {fileID: 995988719}
-  m_Layer: 6
+  - component: {fileID: 995988725}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -57322,6 +57470,19 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 995988717}
   m_Mesh: {fileID: -4773355822595451164, guid: a13c9c6563714a645abe77b2b5b65650, type: 3}
+--- !u!114 &995988725
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 995988717}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!1 &1003105188
 GameObject:
   m_ObjectHideFlags: 0
@@ -59412,6 +59573,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1058438260 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3260618927593402300, guid: c0ba7c3112f60274dbb6712eaa5e18ea, type: 3}
+  m_PrefabInstance: {fileID: 798299698}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1059599305
 GameObject:
   m_ObjectHideFlags: 0
@@ -59695,8 +59861,8 @@ Transform:
   m_GameObject: {fileID: 1061971258}
   serializedVersion: 2
   m_LocalRotation: {x: -0.49991274, y: 0.50008726, z: 0.49991274, w: 0.50008726}
-  m_LocalPosition: {x: 5.783, y: 8.402, z: -26.109}
-  m_LocalScale: {x: 35.949, y: 53.59094, z: 31.918264}
+  m_LocalPosition: {x: 5.783, y: 8.402, z: -25.95}
+  m_LocalScale: {x: 20.206934, y: 53.59094, z: 31.918264}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -62787,6 +62953,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -0.126, y: 90, z: 0.533}
+--- !u!1 &1131175231 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3003125761348225095, guid: 45c3ad5140a477b45ab216cdadab4aca, type: 3}
+  m_PrefabInstance: {fileID: 439072232}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1132413139
 GameObject:
   m_ObjectHideFlags: 0
@@ -65281,6 +65452,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2f11283eec845f54ea571ca4db734ffe, type: 3}
+--- !u!1 &1181533116 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3003125761348225095, guid: 45c3ad5140a477b45ab216cdadab4aca, type: 3}
+  m_PrefabInstance: {fileID: 406779306}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1182177679
 GameObject:
   m_ObjectHideFlags: 0
@@ -72003,7 +72179,7 @@ Transform:
   m_GameObject: {fileID: 1310889672}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: 0.10137117, y: 1.054356, z: -0.0000000018626451}
+  m_LocalPosition: {x: 0.10137117, y: 0.45, z: -0.0000000018626451}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -75462,8 +75638,8 @@ Transform:
   m_GameObject: {fileID: 1370569608}
   serializedVersion: 2
   m_LocalRotation: {x: -0.49991274, y: 0.50008726, z: 0.49991274, w: 0.50008726}
-  m_LocalPosition: {x: -3.904, y: 4.402, z: -15.867}
-  m_LocalScale: {x: 35.949, y: 54.69175, z: 40.11626}
+  m_LocalPosition: {x: -3.904, y: 4.402, z: -15.739}
+  m_LocalScale: {x: 13.6250305, y: 54.69175, z: 40.11626}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -75909,7 +76085,8 @@ GameObject:
   - component: {fileID: 1381737364}
   - component: {fileID: 1381737363}
   - component: {fileID: 1381737362}
-  m_Layer: 6
+  - component: {fileID: 1381737366}
+  m_Layer: 9
   m_Name: LockedDoorMainSecret
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75996,6 +76173,19 @@ Transform:
   - {fileID: 1390152961}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!114 &1381737366
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1381737361}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Locked
 --- !u!1 &1381805867
 GameObject:
   m_ObjectHideFlags: 0
@@ -78019,7 +78209,8 @@ GameObject:
   - component: {fileID: 1412885282}
   - component: {fileID: 1412885281}
   - component: {fileID: 1412885280}
-  m_Layer: 0
+  - component: {fileID: 1412885286}
+  m_Layer: 9
   m_Name: NormalDoorWithSound (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -78159,6 +78350,19 @@ Transform:
   - {fileID: 1763603223}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
+--- !u!114 &1412885286
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1412885279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!43 &1413778305
 Mesh:
   m_ObjectHideFlags: 0
@@ -78865,7 +79069,8 @@ GameObject:
   - component: {fileID: 1418633652}
   - component: {fileID: 1418633651}
   - component: {fileID: 1418633650}
-  m_Layer: 6
+  - component: {fileID: 1418633655}
+  m_Layer: 9
   m_Name: BookButton (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -79039,6 +79244,19 @@ Transform:
   - {fileID: 1072420459}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -180, y: 0, z: -90}
+--- !u!114 &1418633655
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1418633649}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Pull
 --- !u!1 &1421668874
 GameObject:
   m_ObjectHideFlags: 0
@@ -79399,7 +79617,8 @@ GameObject:
   - component: {fileID: 1426172725}
   - component: {fileID: 1426172724}
   - component: {fileID: 1426172723}
-  m_Layer: 6
+  - component: {fileID: 1426172727}
+  m_Layer: 9
   m_Name: LockedDoorMainSculpture
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -79486,6 +79705,19 @@ Transform:
   - {fileID: 17898664}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 270, z: 0}
+--- !u!114 &1426172727
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1426172722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Locked
 --- !u!1 &1434501258
 GameObject:
   m_ObjectHideFlags: 0
@@ -79752,8 +79984,8 @@ Transform:
   m_GameObject: {fileID: 1437586804}
   serializedVersion: 2
   m_LocalRotation: {x: -0.49991274, y: 0.50008726, z: 0.49991274, w: 0.50008726}
-  m_LocalPosition: {x: 7.558, y: 8.401, z: 0.957}
-  m_LocalScale: {x: 35.949, y: -56.59739, z: 31.918264}
+  m_LocalPosition: {x: 7.558, y: 8.401, z: 0.904}
+  m_LocalScale: {x: 14.476354, y: -56.59739, z: 31.918264}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -81174,10 +81406,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 2905719353016917799, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0.329
-      objectReference: {fileID: 0}
     - target: {fileID: 3431540845345672373, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -8.505
@@ -81218,17 +81446,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4695556607819287555, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -0.0859
-      objectReference: {fileID: 0}
     - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
       propertyPath: m_Name
       value: DoubleDoorMain (11)
-      objectReference: {fileID: 0}
-    - target: {fileID: 7565469615231721589, guid: b9aa21b5db7947448a69f6ffb7a2e5f5, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -81980,10 +82200,11 @@ GameObject:
   - component: {fileID: 1475527861}
   - component: {fileID: 1475527860}
   - component: {fileID: 1475527859}
-  - component: {fileID: 1475527858}
   - component: {fileID: 1475527857}
   - component: {fileID: 1475527856}
-  m_Layer: 6
+  - component: {fileID: 1475527862}
+  - component: {fileID: 1475527863}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -82124,20 +82345,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.5475998, y: 3.6640246, z: 1.4050643}
   m_Center: {x: -0.2738038, y: -0.00000087974433, z: 0.11350137}
---- !u!114 &1475527858
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1475527854}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 1475527856}
-  openParameter: OpenDrawer
 --- !u!95 &1475527859
 Animator:
   serializedVersion: 7
@@ -82217,6 +82424,34 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1475527854}
   m_Mesh: {fileID: 2267812358394835646, guid: a13c9c6563714a645abe77b2b5b65650, type: 3}
+--- !u!114 &1475527862
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1475527854}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &1475527863
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1475527854}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 1215131710}
+  OpenDrawerSound: {fileID: 1475527856}
+  openParameter: OpenDrawer
 --- !u!1001 &1477274317
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -86092,7 +86327,7 @@ PlayableDirector:
     value: {fileID: 1319459361}
   - key: {fileID: -6911030195729514734, guid: f90c38019e3532f4aa605e23e17fb270, type: 2}
     value: {fileID: 332889513}
-  - key: {fileID: -5099721479294877902, guid: f90c38019e3532f4aa605e23e17fb270, type: 2}
+  - key: {fileID: 0}
     value: {fileID: 45510963}
   - key: {fileID: 794899231582737716, guid: 8b0771e98a732044ab8845d2bb0c652a, type: 2}
     value: {fileID: 332889513}
@@ -87012,7 +87247,8 @@ GameObject:
   - component: {fileID: 1571372688}
   - component: {fileID: 1571372687}
   - component: {fileID: 1571372686}
-  m_Layer: 6
+  - component: {fileID: 1571372691}
+  m_Layer: 9
   m_Name: BookButton (7)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -87186,6 +87422,19 @@ Transform:
   - {fileID: 345481830}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -180, y: 0, z: -90}
+--- !u!114 &1571372691
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1571372685}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Pull
 --- !u!1 &1571950695
 GameObject:
   m_ObjectHideFlags: 0
@@ -87564,6 +87813,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1578150692 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6114688723357946368, guid: 2a9492ccc71bb734cb0786a98e2a7fac, type: 3}
+  m_PrefabInstance: {fileID: 377478254}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1581337547
 GameObject:
   m_ObjectHideFlags: 0
@@ -92707,10 +92961,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: SculptureEnemeyNoLegs
       objectReference: {fileID: 0}
-    - target: {fileID: 3552769600801556013, guid: ba9f3a6bcee66a34c8303515d9f03372, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 8697063949979067506, guid: ba9f3a6bcee66a34c8303515d9f03372, type: 3}
       propertyPath: playerCamera
       value: 
@@ -93903,7 +94153,8 @@ GameObject:
   - component: {fileID: 1743900002}
   - component: {fileID: 1743900001}
   - component: {fileID: 1743900006}
-  m_Layer: 6
+  - component: {fileID: 1743900007}
+  m_Layer: 9
   m_Name: UnlockedDoor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -94143,6 +94394,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1743900007
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1743899999}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!1 &1744239343
 GameObject:
   m_ObjectHideFlags: 0
@@ -95506,7 +95770,8 @@ GameObject:
   - component: {fileID: 1776666835}
   - component: {fileID: 1776666834}
   - component: {fileID: 1776666833}
-  m_Layer: 6
+  - component: {fileID: 1776666839}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -95739,6 +96004,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1776666831}
   m_Mesh: {fileID: -4773355822595451164, guid: a13c9c6563714a645abe77b2b5b65650, type: 3}
+--- !u!114 &1776666839
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1776666831}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!1 &1780046565 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3003125761348225095, guid: 45c3ad5140a477b45ab216cdadab4aca, type: 3}
+  m_PrefabInstance: {fileID: 588419121}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1781889258
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -97327,7 +97610,8 @@ GameObject:
   - component: {fileID: 1829202285}
   - component: {fileID: 1829202284}
   - component: {fileID: 1829202283}
-  m_Layer: 6
+  - component: {fileID: 1829202287}
+  m_Layer: 9
   m_Name: PuzzleSculpturePaper (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -97487,6 +97771,19 @@ Transform:
   - {fileID: 1488393849}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 135, z: 0}
+--- !u!114 &1829202287
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1829202282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Activate
 --- !u!1 &1831595076
 GameObject:
   m_ObjectHideFlags: 0
@@ -98503,15 +98800,15 @@ PrefabInstance:
       objectReference: {fileID: 271465311}
     - target: {fileID: 4892890375212166814, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 14.588
+      value: 14.93
       objectReference: {fileID: 0}
     - target: {fileID: 4892890375212166814, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -11.021
+      value: -10.78
       objectReference: {fileID: 0}
     - target: {fileID: 4892890375212166814, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 39.16
+      value: 37.81
       objectReference: {fileID: 0}
     - target: {fileID: 4892890375212166814, guid: 331da304b06f4214d8ae8643046fd77d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -99662,7 +99959,8 @@ GameObject:
   - component: {fileID: 1872055836}
   - component: {fileID: 1872055835}
   - component: {fileID: 1872055834}
-  m_Layer: 0
+  - component: {fileID: 1872055839}
+  m_Layer: 9
   m_Name: UnlockedDoor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -99805,6 +100103,19 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1872055832}
   m_Mesh: {fileID: 7950467492934144358, guid: 9e63912d7aa71064dbe8db688ad3289e, type: 3}
+--- !u!114 &1872055839
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1872055832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!1001 &1872840603
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -101190,6 +101501,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 14.243, y: -778.114, z: 0.618}
+--- !u!1 &1898690850 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3260618927593402300, guid: c0ba7c3112f60274dbb6712eaa5e18ea, type: 3}
+  m_PrefabInstance: {fileID: 41238603}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1911031953
 GameObject:
   m_ObjectHideFlags: 0
@@ -101663,6 +101979,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -17.537, z: 0}
+--- !u!1 &1918823277 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3260618927593402300, guid: c0ba7c3112f60274dbb6712eaa5e18ea, type: 3}
+  m_PrefabInstance: {fileID: 1314716598}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1921354660
 GameObject:
   m_ObjectHideFlags: 0
@@ -219772,7 +220093,8 @@ GameObject:
   - component: {fileID: 2088434894}
   - component: {fileID: 2088434893}
   - component: {fileID: 2088434892}
-  m_Layer: 6
+  - component: {fileID: 2088434896}
+  m_Layer: 9
   m_Name: LockedDoorMainRed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -219859,6 +220181,19 @@ Transform:
   - {fileID: 2060498704}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2088434896
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2088434891}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Locked
 --- !u!1001 &2093379376
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -220608,6 +220943,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -407.111, z: 0}
+--- !u!1 &2116541582 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6114688723357946368, guid: 2a9492ccc71bb734cb0786a98e2a7fac, type: 3}
+  m_PrefabInstance: {fileID: 208829743}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2117345897
 GameObject:
   m_ObjectHideFlags: 0
@@ -222129,7 +222469,8 @@ GameObject:
   - component: {fileID: 1224406707056069006}
   - component: {fileID: 6961220783232681353}
   - component: {fileID: 7994922118441138338}
-  m_Layer: 6
+  - component: {fileID: 7994922118441138339}
+  m_Layer: 9
   m_Name: JapanChest (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -222148,7 +222489,8 @@ GameObject:
   - component: {fileID: 1224406708154448727}
   - component: {fileID: 6961220784332142416}
   - component: {fileID: 7994922117324900987}
-  m_Layer: 6
+  - component: {fileID: 7994922117324900988}
+  m_Layer: 9
   m_Name: JapanChest (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -222167,7 +222509,8 @@ GameObject:
   - component: {fileID: 1224406708199757864}
   - component: {fileID: 6961220784376402991}
   - component: {fileID: 7994922117305739524}
-  m_Layer: 6
+  - component: {fileID: 7994922117305739525}
+  m_Layer: 9
   m_Name: JapanChest (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -222186,7 +222529,8 @@ GameObject:
   - component: {fileID: 1224406708348516698}
   - component: {fileID: 6961220784492623197}
   - component: {fileID: 7994922117181327478}
-  m_Layer: 6
+  - component: {fileID: 7994922117181327479}
+  m_Layer: 9
   m_Name: JapanChest (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -222205,7 +222549,8 @@ GameObject:
   - component: {fileID: 1224406707301171950}
   - component: {fileID: 6961220784517975785}
   - component: {fileID: 7994922118221198274}
-  m_Layer: 6
+  - component: {fileID: 7994922118221198275}
+  m_Layer: 9
   m_Name: JapanChest (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -223683,7 +224028,8 @@ GameObject:
   - component: {fileID: 1483012480736989042}
   - component: {fileID: 7274010472717009781}
   - component: {fileID: 7681711431975878238}
-  m_Layer: 6
+  - component: {fileID: 7681711431975878239}
+  m_Layer: 9
   m_Name: JapanChest
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -224789,10 +225135,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 597633655202811175, guid: 42b532742ecb74a409e5a3656421049a, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 1605584303891031521, guid: 42b532742ecb74a409e5a3656421049a, type: 3}
       propertyPath: m_LocalPosition.x
       value: 11.211
@@ -224833,13 +225175,13 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 6553840063813799194, guid: 42b532742ecb74a409e5a3656421049a, type: 3}
-      propertyPath: m_Resource
-      value: 
-      objectReference: {fileID: 8300000, guid: 1a4f999798a0ada4bb6973529c9d511b, type: 3}
     - target: {fileID: 8412102304116786522, guid: 42b532742ecb74a409e5a3656421049a, type: 3}
       propertyPath: m_Name
       value: PuzzleSculptureStart
+      objectReference: {fileID: 0}
+    - target: {fileID: 8412102304116786522, guid: 42b532742ecb74a409e5a3656421049a, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -224895,8 +225237,8 @@ Transform:
   m_GameObject: {fileID: 1002632027730241967}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: -5.171, y: 4.386, z: -8.168}
-  m_LocalScale: {x: 35.949, y: 54.69175, z: 40.11626}
+  m_LocalPosition: {x: -5.318, y: 4.386, z: -8.168}
+  m_LocalScale: {x: 10.079381, y: 54.69175, z: 40.11626}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -225207,7 +225549,8 @@ GameObject:
   - component: {fileID: 8992179552135064785}
   - component: {fileID: 1948224947870971852}
   - component: {fileID: 8992179552135064786}
-  m_Layer: 6
+  - component: {fileID: 8992179552135064787}
+  m_Layer: 9
   m_Name: BookButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -230624,20 +230967,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
   OpenDrawerSound: {fileID: 8957198190139857120}
   openParameter: OpenDrawer
---- !u!114 &2586644417786865271
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8957198189387059897}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 8957198189387059898}
-  openParameter: OpenDrawer
 --- !u!114 &2586644417902304832
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -230680,34 +231009,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
   OpenDrawerSound: {fileID: 8957198189452332681}
   openParameter: OpenDrawer
---- !u!114 &2586644418144353952
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8957198189046483566}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 8957198189046483567}
-  openParameter: OpenDrawer
---- !u!114 &2586644418211422772
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8957198189247846138}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 7992161562245085926}
-  openParameter: OpenDrawer
 --- !u!114 &2586644418579950553
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -230735,48 +231036,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
   OpenDrawerSound: {fileID: 8957198188517422422}
-  openParameter: OpenDrawer
---- !u!114 &2586644418782397027
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8957198188672677549}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 8957198188672677550}
-  openParameter: OpenDrawer
---- !u!114 &2586644418785218997
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8957198188673918331}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 8957198188673918332}
-  openParameter: OpenDrawer
---- !u!114 &2586644418847151473
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8957198188343681471}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 8957198188343681472}
   openParameter: OpenDrawer
 --- !u!114 &2586644418933673116
 MonoBehaviour:
@@ -233708,7 +233967,8 @@ GameObject:
   - component: {fileID: 7781676525544213928}
   - component: {fileID: 3181289780920736860}
   - component: {fileID: 3063279241144754292}
-  m_Layer: 6
+  - component: {fileID: 7781676525544213929}
+  m_Layer: 9
   m_Name: LockedDoorMainYellow
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -233993,7 +234253,8 @@ GameObject:
   - component: {fileID: 3907470464508715601}
   - component: {fileID: 7729644575803766384}
   - component: {fileID: 9089698415824397642}
-  m_Layer: 6
+  - component: {fileID: 9089698415824397643}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234012,10 +234273,11 @@ GameObject:
   - component: {fileID: 8409139096730415204}
   - component: {fileID: 337181390973769246}
   - component: {fileID: 9089698415823156895}
-  - component: {fileID: 3907470464509440391}
   - component: {fileID: 7729644575806711206}
   - component: {fileID: 9089698415823156896}
-  m_Layer: 6
+  - component: {fileID: 9089698415823156897}
+  - component: {fileID: 9089698415823156898}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234034,10 +234296,11 @@ GameObject:
   - component: {fileID: 8409139096790161886}
   - component: {fileID: 337181390903508900}
   - component: {fileID: 9089698415895387941}
-  - component: {fileID: 3907470464302946365}
   - component: {fileID: 7729644575597923356}
   - component: {fileID: 4385338686836788302}
-  m_Layer: 6
+  - component: {fileID: 9089698415895387942}
+  - component: {fileID: 9089698415895387943}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234056,10 +234319,11 @@ GameObject:
   - component: {fileID: 8409139096818430876}
   - component: {fileID: 337181390843680230}
   - component: {fileID: 9089698415936337255}
-  - component: {fileID: 3907470464329151103}
   - component: {fileID: 7729644575710176862}
   - component: {fileID: 9089698415936337256}
-  m_Layer: 6
+  - component: {fileID: 9089698415936337257}
+  - component: {fileID: 9089698415936337258}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234078,10 +234342,11 @@ GameObject:
   - component: {fileID: 8409139096384789646}
   - component: {fileID: 337181391285877492}
   - component: {fileID: 9089698416035601013}
-  - component: {fileID: 3907470464699604333}
   - component: {fileID: 7729644576013650252}
   - component: {fileID: 4385338686447077662}
-  m_Layer: 6
+  - component: {fileID: 9089698416035601014}
+  - component: {fileID: 9089698416035601015}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234100,10 +234365,11 @@ GameObject:
   - component: {fileID: 8409139096427706615}
   - component: {fileID: 337181391274253965}
   - component: {fileID: 9089698416057581068}
-  - component: {fileID: 3907470464744782100}
   - component: {fileID: 7729644576106933557}
   - component: {fileID: 9089698416057581069}
-  m_Layer: 6
+  - component: {fileID: 9089698416057581070}
+  - component: {fileID: 9089698416057581071}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234125,7 +234391,8 @@ GameObject:
   - component: {fileID: 3907470464570517141}
   - component: {fileID: 7729644575867794100}
   - component: {fileID: 9089698416165249422}
-  m_Layer: 6
+  - component: {fileID: 9089698416165249423}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234144,10 +234411,11 @@ GameObject:
   - component: {fileID: 8409139096546147995}
   - component: {fileID: 337181391123994849}
   - component: {fileID: 9089698416209803360}
-  - component: {fileID: 3907470464593051512}
   - component: {fileID: 7729644575990983513}
   - component: {fileID: 9089698416209803361}
-  m_Layer: 6
+  - component: {fileID: 9089698416209803362}
+  - component: {fileID: 9089698416209803363}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234169,7 +234437,8 @@ GameObject:
   - component: {fileID: 3907470464939905488}
   - component: {fileID: 7729644576302122481}
   - component: {fileID: 4385338687272388003}
-  m_Layer: 6
+  - component: {fileID: 9089698416265090761}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234191,7 +234460,8 @@ GameObject:
   - component: {fileID: 3907470464872762692}
   - component: {fileID: 7729644576235051365}
   - component: {fileID: 9089698416466446941}
-  m_Layer: 6
+  - component: {fileID: 9089698416466446942}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234210,10 +234480,11 @@ GameObject:
   - component: {fileID: 8409139095328189511}
   - component: {fileID: 337181390225852989}
   - component: {fileID: 9089698414941448892}
-  - component: {fileID: 3907470463646805412}
   - component: {fileID: 7729644574925011333}
   - component: {fileID: 9089698414941448893}
-  m_Layer: 6
+  - component: {fileID: 9089698414941448894}
+  - component: {fileID: 9089698414941448895}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234232,10 +234503,11 @@ GameObject:
   - component: {fileID: 8409139095346366529}
   - component: {fileID: 337181390176153147}
   - component: {fileID: 9089698414993510074}
-  - component: {fileID: 3907470463661836706}
   - component: {fileID: 7729644575042870659}
   - component: {fileID: 9089698414993510075}
-  m_Layer: 6
+  - component: {fileID: 9089698414993510076}
+  - component: {fileID: 9089698414993510077}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234254,10 +234526,11 @@ GameObject:
   - component: {fileID: 8409139095395177318}
   - component: {fileID: 337181390158902556}
   - component: {fileID: 9089698415008798109}
-  - component: {fileID: 3907470463713694341}
   - component: {fileID: 7729644574992090788}
   - component: {fileID: 9089698415008798110}
-  m_Layer: 6
+  - component: {fileID: 9089698415008798111}
+  - component: {fileID: 9089698415008798112}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234279,7 +234552,8 @@ GameObject:
   - component: {fileID: 3907470463458153875}
   - component: {fileID: 7729644574839177650}
   - component: {fileID: 9089698415062454924}
-  m_Layer: 6
+  - component: {fileID: 9089698415062454925}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234298,10 +234572,11 @@ GameObject:
   - component: {fileID: 8409139095136086531}
   - component: {fileID: 337181390385024121}
   - component: {fileID: 9089698415336058104}
-  - component: {fileID: 9089698415336058105}
   - component: {fileID: 9089698415336058106}
   - component: {fileID: 9089698415336058107}
-  m_Layer: 6
+  - component: {fileID: 9089698415336058108}
+  - component: {fileID: 9089698415336058109}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234323,7 +234598,8 @@ GameObject:
   - component: {fileID: 3907470463848144885}
   - component: {fileID: 7729644575126342612}
   - component: {fileID: 9089698415411222766}
-  m_Layer: 6
+  - component: {fileID: 9089698415411222767}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234345,7 +234621,8 @@ GameObject:
   - component: {fileID: 9089698415470494541}
   - component: {fileID: 9089698415470494542}
   - component: {fileID: 9089698415470494543}
-  m_Layer: 6
+  - component: {fileID: 9089698415470494545}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234365,7 +234642,8 @@ GameObject:
   - component: {fileID: 5419544808825706227}
   - component: {fileID: 4691255744638007961}
   - component: {fileID: 2799391595152351620}
-  m_Layer: 6
+  - component: {fileID: 8233329992696599335}
+  m_Layer: 9
   m_Name: BookButton (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234488,10 +234766,11 @@ GameObject:
   - component: {fileID: 4567748184447145738}
   - component: {fileID: 5210704824632302747}
   - component: {fileID: 6647026074101385942}
-  - component: {fileID: 7646948405133196476}
   - component: {fileID: 4833789177650636635}
   - component: {fileID: 7646948405133196477}
-  m_Layer: 6
+  - component: {fileID: 7646948405133196478}
+  - component: {fileID: 7646948405133196479}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -234569,48 +234848,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
   OpenDrawerSound: {fileID: 9089698415062454924}
   openParameter: OpenDrawer
---- !u!114 &3907470463646805412
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3790396547342039186}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 9089698414941448893}
-  openParameter: OpenDrawer
---- !u!114 &3907470463661836706
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3790396547392003220}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 9089698414993510075}
-  openParameter: OpenDrawer
---- !u!114 &3907470463713694341
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3790396547409348531}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 9089698415008798110}
-  openParameter: OpenDrawer
 --- !u!114 &3907470463848144885
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -234624,34 +234861,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
   OpenDrawerSound: {fileID: 9089698415411222766}
-  openParameter: OpenDrawer
---- !u!114 &3907470464302946365
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3790396546144816395}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 4385338686836788302}
-  openParameter: OpenDrawer
---- !u!114 &3907470464329151103
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3790396546187831113}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 9089698415936337256}
   openParameter: OpenDrawer
 --- !u!114 &3907470464508715601
 MonoBehaviour:
@@ -234667,20 +234876,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
   OpenDrawerSound: {fileID: 9089698415824397642}
   openParameter: OpenDrawer
---- !u!114 &3907470464509440391
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3790396546074649777}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 9089698415823156896}
-  openParameter: OpenDrawer
 --- !u!114 &3907470464570517141
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -234694,48 +234889,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
   OpenDrawerSound: {fileID: 9089698416165249422}
-  openParameter: OpenDrawer
---- !u!114 &3907470464593051512
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3790396546460805710}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 9089698416209803361}
-  openParameter: OpenDrawer
---- !u!114 &3907470464699604333
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3790396546282932315}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 4385338686447077662}
-  openParameter: OpenDrawer
---- !u!114 &3907470464744782100
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3790396546311171106}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 9089698416057581069}
   openParameter: OpenDrawer
 --- !u!114 &3907470464872762692
 MonoBehaviour:
@@ -236171,8 +236324,8 @@ GameObject:
   - component: {fileID: 8075575420271657247}
   - component: {fileID: 764139907301499294}
   - component: {fileID: 8521814971781026820}
-  - component: {fileID: 8521814971781026821}
   - component: {fileID: 8521814971781026822}
+  - component: {fileID: 8521814971781026823}
   m_Layer: 6
   m_Name: Drawer
   m_TagString: Untagged
@@ -237159,7 +237312,7 @@ Transform:
   m_GameObject: {fileID: 7410807432879738061}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: 0.7071068, w: 0}
-  m_LocalPosition: {x: -24.87, y: -4.414, z: -15.428}
+  m_LocalPosition: {x: -24.87, y: -4.585, z: -15.428}
   m_LocalScale: {x: -0.20618181, y: -0.04739201, z: -0.022696232}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -237725,22 +237878,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 103729733423315854, guid: a8787ced60320774f896a0f5c4239cb1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 348246349576313046, guid: a8787ced60320774f896a0f5c4239cb1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 498292912801348591, guid: a8787ced60320774f896a0f5c4239cb1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 503977116757658526, guid: a8787ced60320774f896a0f5c4239cb1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 2067156172123136172, guid: a8787ced60320774f896a0f5c4239cb1, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.286
@@ -237781,33 +237918,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 90
       objectReference: {fileID: 0}
-    - target: {fileID: 3258146464268786132, guid: a8787ced60320774f896a0f5c4239cb1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3360380920613823790, guid: a8787ced60320774f896a0f5c4239cb1, type: 3}
-      propertyPath: 'm_Materials.Array.data[1]'
-      value: 
-      objectReference: {fileID: 2100000, guid: c11a15cb3cd72554e94279e3b731af44, type: 2}
-    - target: {fileID: 3379659320463988346, guid: a8787ced60320774f896a0f5c4239cb1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4642242791636282222, guid: a8787ced60320774f896a0f5c4239cb1, type: 3}
       propertyPath: m_Name
       value: DrawingTable
-      objectReference: {fileID: 0}
-    - target: {fileID: 4642242791636282222, guid: a8787ced60320774f896a0f5c4239cb1, type: 3}
-      propertyPath: m_Layer
-      value: 6
-      objectReference: {fileID: 0}
-    - target: {fileID: 5052580777738418092, guid: a8787ced60320774f896a0f5c4239cb1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5847147040280443678, guid: a8787ced60320774f896a0f5c4239cb1, type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -238854,7 +238967,8 @@ GameObject:
   - component: {fileID: 7439585737489772659}
   - component: {fileID: 6039282827398682149}
   - component: {fileID: 3287028004930158941}
-  m_Layer: 6
+  - component: {fileID: 7439585737489772660}
+  m_Layer: 9
   m_Name: PuzzleSculpturePaper (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -238996,7 +239110,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7441517699561776148, guid: 6df43055a8f62ea4a914bede79afa626, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.402
+      value: -4.573
       objectReference: {fileID: 0}
     - target: {fileID: 7441517699561776148, guid: 6df43055a8f62ea4a914bede79afa626, type: 3}
       propertyPath: m_LocalPosition.z
@@ -239576,10 +239690,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: SamuraiArmorStand
       objectReference: {fileID: 0}
-    - target: {fileID: 8759624518196744960, guid: f8c7db795d779b24791c92fea19cdb85, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -239849,10 +239959,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 2345939180903043066, guid: 9cd1c3074e2544d4295293dd1e12ea8a, type: 3}
-      propertyPath: m_Resource
-      value: 
-      objectReference: {fileID: 8300000, guid: 1a4f999798a0ada4bb6973529c9d511b, type: 3}
     - target: {fileID: 3119653262723794333, guid: 9cd1c3074e2544d4295293dd1e12ea8a, type: 3}
       propertyPath: m_LocalPosition.x
       value: -6.729
@@ -239893,37 +239999,13 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5761129774605484053, guid: 9cd1c3074e2544d4295293dd1e12ea8a, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6244418587236144943, guid: 9cd1c3074e2544d4295293dd1e12ea8a, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6578641041603729957, guid: 9cd1c3074e2544d4295293dd1e12ea8a, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 7621373353841631117, guid: 9cd1c3074e2544d4295293dd1e12ea8a, type: 3}
       propertyPath: m_Name
       value: PuzzleSculptureEnd
       objectReference: {fileID: 0}
     - target: {fileID: 7621373353841631117, guid: 9cd1c3074e2544d4295293dd1e12ea8a, type: 3}
       propertyPath: m_Layer
-      value: 6
-      objectReference: {fileID: 0}
-    - target: {fileID: 7959556700158905105, guid: 9cd1c3074e2544d4295293dd1e12ea8a, type: 3}
-      propertyPath: m_Size.x
-      value: 1.910892
-      objectReference: {fileID: 0}
-    - target: {fileID: 7959556700158905105, guid: 9cd1c3074e2544d4295293dd1e12ea8a, type: 3}
-      propertyPath: m_Center.x
-      value: 1.1908894
-      objectReference: {fileID: 0}
-    - target: {fileID: 7959556700158905105, guid: 9cd1c3074e2544d4295293dd1e12ea8a, type: 3}
-      propertyPath: m_Center.z
-      value: 0.11003741
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -241467,7 +241549,8 @@ GameObject:
   - component: {fileID: 5332300738115759896}
   - component: {fileID: 9147166196651886926}
   - component: {fileID: 45961805956980278}
-  m_Layer: 6
+  - component: {fileID: 9147166196651886927}
+  m_Layer: 9
   m_Name: PuzzleSculpturePaper (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -241486,7 +241569,8 @@ GameObject:
   - component: {fileID: 5340832807829804325}
   - component: {fileID: 9146550604232291187}
   - component: {fileID: 53227794188919819}
-  m_Layer: 6
+  - component: {fileID: 9146550604232291188}
+  m_Layer: 9
   m_Name: PuzzleSculpturePaper
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -242650,6 +242734,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 3.567432, y: 5.9660144, z: 2.4558563}
   m_Center: {x: 0.3626196, y: 2.9636111, z: 0.110031866}
+--- !u!114 &7439585737489772660
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5717757295403540169}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Activate
 --- !u!114 &7443428428521159947
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -242714,6 +242811,10 @@ PrefabInstance:
     - target: {fileID: 9170075149200051011, guid: f98f946c979f8704b82cd9a3e059ec02, type: 3}
       propertyPath: m_Name
       value: PuzzleBlue
+      objectReference: {fileID: 0}
+    - target: {fileID: 9170075149200051011, guid: f98f946c979f8704b82cd9a3e059ec02, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -242937,6 +243038,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PuzzleYellow
       objectReference: {fileID: 0}
+    - target: {fileID: 9204333470064311179, guid: 0ee14ed891d9703438d6dff7a85213d9, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -243043,20 +243148,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &7646948405133196476
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3869907234614593650}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 7646948405133196477}
-  openParameter: OpenDrawer
 --- !u!82 &7646948405133196477
 AudioSource:
   m_ObjectHideFlags: 0
@@ -243154,6 +243245,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &7646948405133196478
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3869907234614593650}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &7646948405133196479
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3869907234614593650}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 3354720363842416074}
+  OpenDrawerSound: {fileID: 7646948405133196477}
+  openParameter: OpenDrawer
 --- !u!1 &7662640761534100978
 GameObject:
   m_ObjectHideFlags: 0
@@ -243295,6 +243414,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &7681711431975878239
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 294375792963306421}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Old wooden chest
 --- !u!4 &7685349443495471699
 Transform:
   m_ObjectHideFlags: 0
@@ -243749,6 +243881,19 @@ MonoBehaviour:
   cubesPlaced: 0
   matchAnimator: {fileID: 3181289780920736860}
   animationTrigger: Unlock
+--- !u!114 &7781676525544213929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3664693744176866250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Locked Door
 --- !u!4 &7827522161961732735
 Transform:
   m_ObjectHideFlags: 0
@@ -244649,6 +244794,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &7994922117181327479
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 35067475065714077}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Old wooden chest
 --- !u!95 &7994922117305739524
 Animator:
   serializedVersion: 7
@@ -244671,6 +244829,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &7994922117305739525
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 35067474942350575}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Old wooden chest
 --- !u!95 &7994922117324900987
 Animator:
   serializedVersion: 7
@@ -244693,6 +244864,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &7994922117324900988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 35067474922141584}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Old wooden chest
 --- !u!95 &7994922118221198274
 Animator:
   serializedVersion: 7
@@ -244715,6 +244899,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &7994922118221198275
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 35067475771723305}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Old wooden chest
 --- !u!95 &7994922118441138338
 Animator:
   serializedVersion: 7
@@ -244737,6 +244934,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &7994922118441138339
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 35067473941169481}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Old wooden chest
 --- !u!4 &8056658695879016266
 Transform:
   m_ObjectHideFlags: 0
@@ -244855,7 +245065,8 @@ GameObject:
   - component: {fileID: 3291152844319045898}
   - component: {fileID: 1822872012714411698}
   - component: {fileID: 8278160623687988736}
-  m_Layer: 0
+  - component: {fileID: 8278160623687988737}
+  m_Layer: 9
   m_Name: UnlockedDoor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -245006,6 +245217,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.2862728, y: 0.96837425, z: 5.912795}
   m_Center: {x: 0.17288288, y: -2.8941894, z: -0.9127969}
+--- !u!114 &8233329992696599335
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790904435413295415}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Pull
 --- !u!33 &8248004265070571698
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -245126,6 +245350,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8278160623687988737
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8104774596179018788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!23 &8303782492766027550
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -246229,20 +246466,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.329506, y: 3.664026, z: 1.4050643}
   m_Center: {x: -0.1647532, y: -0.0000000034547136, z: 0.11350131}
---- !u!114 &8521814971781026821
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4622360271478043568}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 8521814971781026822}
-  openParameter: OpenDrawer
 --- !u!82 &8521814971781026822
 AudioSource:
   m_ObjectHideFlags: 0
@@ -246340,6 +246563,21 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8521814971781026823
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4622360271478043568}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 1780046565}
+  OpenDrawerSound: {fileID: 8521814971781026822}
+  openParameter: OpenDrawer
 --- !u!33 &8527953545727322711
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -246409,7 +246647,8 @@ GameObject:
   - component: {fileID: 286166795900743683}
   - component: {fileID: 7222494808986708766}
   - component: {fileID: 8537105731429034926}
-  m_Layer: 6
+  - component: {fileID: 8537105731429034927}
+  m_Layer: 9
   m_Name: BookButton (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -246432,6 +246671,19 @@ MonoBehaviour:
   correctFeedback: {fileID: 286166795900743683}
   wrongFeedback: {fileID: 0}
   InteractSound: {fileID: 7222494808986708766}
+--- !u!114 &8537105731429034927
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8537105731429034925}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Pull
 --- !u!82 &8538067851209976040
 AudioSource:
   m_ObjectHideFlags: 0
@@ -248047,7 +248299,8 @@ GameObject:
   - component: {fileID: 2586644418933673116}
   - component: {fileID: 788096736127326075}
   - component: {fileID: 8957198188252969043}
-  m_Layer: 6
+  - component: {fileID: 8957198188252969044}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -248151,6 +248404,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8957198188252969044
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198188252969042}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!1 &8957198188343681471
 GameObject:
   m_ObjectHideFlags: 0
@@ -248163,10 +248429,11 @@ GameObject:
   - component: {fileID: 8545886704550936263}
   - component: {fileID: 120141461836199254}
   - component: {fileID: 1568390204786942747}
-  - component: {fileID: 2586644418847151473}
   - component: {fileID: 788096736083824278}
   - component: {fileID: 8957198188343681472}
-  m_Layer: 6
+  - component: {fileID: 8957198188343681473}
+  - component: {fileID: 8957198188343681474}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -248270,6 +248537,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8957198188343681473
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198188343681471}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &8957198188343681474
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198188343681471}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 343824437}
+  OpenDrawerSound: {fileID: 8957198188343681472}
+  openParameter: OpenDrawer
 --- !u!1 &8957198188368920126
 GameObject:
   m_ObjectHideFlags: 0
@@ -248285,7 +248580,8 @@ GameObject:
   - component: {fileID: 2586644419086027504}
   - component: {fileID: 788096736245895447}
   - component: {fileID: 8957198188368920127}
-  m_Layer: 6
+  - component: {fileID: 8957198188368920128}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -248389,6 +248685,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8957198188368920128
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198188368920126}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!1 &8957198188481157703
 GameObject:
   m_ObjectHideFlags: 0
@@ -248404,13 +248713,27 @@ GameObject:
   - component: {fileID: 2586644418961337993}
   - component: {fileID: 788096736221836654}
   - component: {fileID: 7992161561470105179}
-  m_Layer: 6
+  - component: {fileID: 8957198188481157704}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!114 &8957198188481157704
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198188481157703}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!1 &8957198188517422421
 GameObject:
   m_ObjectHideFlags: 0
@@ -248426,7 +248749,8 @@ GameObject:
   - component: {fileID: 2586644418652307867}
   - component: {fileID: 788096735855434364}
   - component: {fileID: 8957198188517422422}
-  m_Layer: 6
+  - component: {fileID: 8957198188517422423}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -248530,6 +248854,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8957198188517422423
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198188517422421}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!1 &8957198188610756375
 GameObject:
   m_ObjectHideFlags: 0
@@ -248545,13 +248882,27 @@ GameObject:
   - component: {fileID: 2586644418579950553}
   - component: {fileID: 788096735816593470}
   - component: {fileID: 7992161561608155915}
-  m_Layer: 6
+  - component: {fileID: 8957198188610756376}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!114 &8957198188610756376
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198188610756375}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!1 &8957198188672677549
 GameObject:
   m_ObjectHideFlags: 0
@@ -248564,10 +248915,11 @@ GameObject:
   - component: {fileID: 8545886705014139349}
   - component: {fileID: 120141462312510020}
   - component: {fileID: 1568390205262738441}
-  - component: {fileID: 2586644418782397027}
   - component: {fileID: 788096736010688900}
   - component: {fileID: 8957198188672677550}
-  m_Layer: 6
+  - component: {fileID: 8957198188672677551}
+  - component: {fileID: 8957198188672677552}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -248671,6 +249023,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8957198188672677551
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198188672677549}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &8957198188672677552
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198188672677549}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 1058438260}
+  OpenDrawerSound: {fileID: 8957198188672677550}
+  openParameter: OpenDrawer
 --- !u!1 &8957198188673918331
 GameObject:
   m_ObjectHideFlags: 0
@@ -248683,10 +249063,11 @@ GameObject:
   - component: {fileID: 8545886705015388675}
   - component: {fileID: 120141462311268754}
   - component: {fileID: 1568390205261883359}
-  - component: {fileID: 2586644418785218997}
   - component: {fileID: 788096736013503058}
   - component: {fileID: 8957198188673918332}
-  m_Layer: 6
+  - component: {fileID: 8957198188673918333}
+  - component: {fileID: 8957198188673918334}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -248790,6 +249171,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8957198188673918333
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198188673918331}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &8957198188673918334
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198188673918331}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 5536695905395914868}
+  OpenDrawerSound: {fileID: 8957198188673918332}
+  openParameter: OpenDrawer
 --- !u!1 &8957198189046483566
 GameObject:
   m_ObjectHideFlags: 0
@@ -248802,10 +249211,11 @@ GameObject:
   - component: {fileID: 8545886705387951382}
   - component: {fileID: 120141461602098823}
   - component: {fileID: 1568390204620474570}
-  - component: {fileID: 2586644418144353952}
   - component: {fileID: 788096736386606407}
   - component: {fileID: 8957198189046483567}
-  m_Layer: 6
+  - component: {fileID: 8957198189046483568}
+  - component: {fileID: 8957198189046483569}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -248909,6 +249319,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8957198189046483568
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198189046483566}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &8957198189046483569
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198189046483566}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 2195594502495145405}
+  OpenDrawerSound: {fileID: 8957198189046483567}
+  openParameter: OpenDrawer
 --- !u!1 &8957198189247846138
 GameObject:
   m_ObjectHideFlags: 0
@@ -248921,16 +249359,45 @@ GameObject:
   - component: {fileID: 8545886705455024514}
   - component: {fileID: 120141461669167635}
   - component: {fileID: 1568390204687619166}
-  - component: {fileID: 2586644418211422772}
   - component: {fileID: 788096736453687763}
   - component: {fileID: 7992161562245085926}
-  m_Layer: 6
+  - component: {fileID: 8957198189247846139}
+  - component: {fileID: 8957198189247846140}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!114 &8957198189247846139
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198189247846138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &8957198189247846140
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198189247846138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 7304987797466300450}
+  OpenDrawerSound: {fileID: 7992161562245085926}
+  openParameter: OpenDrawer
 --- !u!1 &8957198189387059897
 GameObject:
   m_ObjectHideFlags: 0
@@ -248943,10 +249410,11 @@ GameObject:
   - component: {fileID: 8545886705577790913}
   - component: {fileID: 120141460707575376}
   - component: {fileID: 1568390203725860893}
-  - component: {fileID: 2586644417786865271}
   - component: {fileID: 788096734980259216}
   - component: {fileID: 8957198189387059898}
-  m_Layer: 6
+  - component: {fileID: 8957198189387059899}
+  - component: {fileID: 8957198189387059900}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -249050,6 +249518,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8957198189387059899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198189387059897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &8957198189387059900
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198189387059897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 1898690850}
+  OpenDrawerSound: {fileID: 8957198189387059898}
+  openParameter: OpenDrawer
 --- !u!1 &8957198189452332680
 GameObject:
   m_ObjectHideFlags: 0
@@ -249065,7 +249561,8 @@ GameObject:
   - component: {fileID: 2586644417985837638}
   - component: {fileID: 788096735179219361}
   - component: {fileID: 8957198189452332681}
-  m_Layer: 6
+  - component: {fileID: 8957198189452332682}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -249169,6 +249666,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8957198189452332682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198189452332680}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!1 &8957198189468669359
 GameObject:
   m_ObjectHideFlags: 0
@@ -249184,7 +249694,8 @@ GameObject:
   - component: {fileID: 2586644417969627489}
   - component: {fileID: 788096735197657734}
   - component: {fileID: 8957198189468669360}
-  m_Layer: 6
+  - component: {fileID: 8957198189468669361}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -249288,6 +249799,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8957198189468669361
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198189468669359}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!1 &8957198189535865486
 GameObject:
   m_ObjectHideFlags: 0
@@ -249303,7 +249827,8 @@ GameObject:
   - component: {fileID: 2586644417902304832}
   - component: {fileID: 788096735130551719}
   - component: {fileID: 8957198189535865487}
-  m_Layer: 6
+  - component: {fileID: 8957198189535865488}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -249407,6 +249932,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8957198189535865488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198189535865486}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!1 &8957198190063797118
 GameObject:
   m_ObjectHideFlags: 0
@@ -249420,9 +249958,10 @@ GameObject:
   - component: {fileID: 120141460316346263}
   - component: {fileID: 1568390203335115226}
   - component: {fileID: 8957198190063797120}
-  - component: {fileID: 8957198190063797121}
   - component: {fileID: 8957198190063797122}
-  m_Layer: 6
+  - component: {fileID: 8957198190063797123}
+  - component: {fileID: 8957198190063797124}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -249450,20 +249989,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.6342134, y: 3.6640246, z: 1.4050643}
   m_Center: {x: -0.31710643, y: -0.0000019104589, z: 0.11350137}
---- !u!114 &8957198190063797121
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8957198190063797118}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 8957198190063797122}
-  openParameter: OpenDrawer
 --- !u!82 &8957198190063797122
 AudioSource:
   m_ObjectHideFlags: 0
@@ -249561,6 +250086,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8957198190063797123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198190063797118}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &8957198190063797124
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198190063797118}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 1181533116}
+  OpenDrawerSound: {fileID: 8957198190063797122}
+  openParameter: OpenDrawer
 --- !u!1 &8957198190139857119
 GameObject:
   m_ObjectHideFlags: 0
@@ -249576,7 +250129,9 @@ GameObject:
   - component: {fileID: 2586644417029876753}
   - component: {fileID: 788096735331907574}
   - component: {fileID: 8957198190139857120}
-  m_Layer: 6
+  - component: {fileID: 8957198190139857121}
+  - component: {fileID: 8957198190139857122}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -249680,6 +250235,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &8957198190139857121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198190139857119}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &8957198190139857122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198190139857119}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 2116541582}
+  OpenDrawerSound: {fileID: 8957198190139857120}
+  openParameter: OpenDrawer
 --- !u!1 &8957198190197861578
 GameObject:
   m_ObjectHideFlags: 0
@@ -249693,9 +250276,10 @@ GameObject:
   - component: {fileID: 120141460450736163}
   - component: {fileID: 1568390203469180526}
   - component: {fileID: 9059350904446940029}
-  - component: {fileID: 9059350904446940030}
   - component: {fileID: 9059350904446940031}
-  m_Layer: 6
+  - component: {fileID: 9059350904446940032}
+  - component: {fileID: 9059350904446940033}
+  m_Layer: 9
   m_Name: Drawer1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -249797,6 +250381,19 @@ MonoBehaviour:
   correctFeedback: {fileID: 8992179552135064785}
   wrongFeedback: {fileID: 0}
   InteractSound: {fileID: 1948224947870971852}
+--- !u!114 &8992179552135064787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 669889458595772287}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Pull
 --- !u!4 &8999390809831330688
 Transform:
   m_ObjectHideFlags: 0
@@ -249832,10 +250429,11 @@ GameObject:
   - component: {fileID: 4416257858510163643}
   - component: {fileID: 5572950394980313281}
   - component: {fileID: 4026192670943627328}
-  - component: {fileID: 9205621265671114584}
   - component: {fileID: 2503938317038017401}
   - component: {fileID: 9205621265671114585}
-  m_Layer: 6
+  - component: {fileID: 9205621265671114586}
+  - component: {fileID: 9205621265671114587}
+  m_Layer: 9
   m_Name: Drawer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -249886,20 +250484,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.4883335, y: 3.6640246, z: 1.4050643}
   m_Center: {x: -0.24416575, y: -0.0000019168926, z: 0.11350137}
---- !u!114 &9059350904446940030
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8957198190197861578}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 9059350904446940031}
-  openParameter: OpenDrawer
 --- !u!82 &9059350904446940031
 AudioSource:
   m_ObjectHideFlags: 0
@@ -249997,6 +250581,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9059350904446940032
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198190197861578}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &9059350904446940033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957198190197861578}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 1131175231}
+  OpenDrawerSound: {fileID: 9059350904446940031}
+  openParameter: OpenDrawer
 --- !u!4 &9073251018124200433
 Transform:
   m_ObjectHideFlags: 0
@@ -250381,6 +250993,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9089698414941448894
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396547342039186}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &9089698414941448895
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396547342039186}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 6546170997460531774}
+  OpenDrawerSound: {fileID: 9089698414941448893}
+  openParameter: OpenDrawer
 --- !u!95 &9089698414993510074
 Animator:
   serializedVersion: 7
@@ -250500,6 +251140,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9089698414993510076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396547392003220}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &9089698414993510077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396547392003220}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 1918823277}
+  OpenDrawerSound: {fileID: 9089698414993510075}
+  openParameter: OpenDrawer
 --- !u!95 &9089698415008798109
 Animator:
   serializedVersion: 7
@@ -250619,6 +251287,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9089698415008798111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396547409348531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &9089698415008798112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396547409348531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 6655612848162877325}
+  OpenDrawerSound: {fileID: 9089698415008798110}
+  openParameter: OpenDrawer
 --- !u!95 &9089698415062454923
 Animator:
   serializedVersion: 7
@@ -250738,6 +251434,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9089698415062454925
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396547457269925}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!95 &9089698415336058104
 Animator:
   serializedVersion: 7
@@ -250760,20 +251469,6 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!114 &9089698415336058105
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3790396547737140950}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 9089698415336058107}
-  openParameter: OpenDrawer
 --- !u!65 &9089698415336058106
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -250892,6 +251587,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9089698415336058108
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396547737140950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &9089698415336058109
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396547737140950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 3598691223064274958}
+  OpenDrawerSound: {fileID: 9089698415336058107}
+  openParameter: OpenDrawer
 --- !u!95 &9089698415411222765
 Animator:
   serializedVersion: 7
@@ -251011,6 +251734,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9089698415411222767
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396547811773123}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!95 &9089698415470494540
 Animator:
   serializedVersion: 7
@@ -251165,6 +251901,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9089698415470494545
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396547871052130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!95 &9089698415823156895
 Animator:
   serializedVersion: 7
@@ -251284,6 +252033,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9089698415823156897
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546074649777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &9089698415823156898
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546074649777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 2908673585140593080}
+  OpenDrawerSound: {fileID: 9089698415823156896}
+  openParameter: OpenDrawer
 --- !u!95 &9089698415824397641
 Animator:
   serializedVersion: 7
@@ -251403,6 +252180,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9089698415824397643
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546073278311}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!95 &9089698415895387941
 Animator:
   serializedVersion: 7
@@ -251425,6 +252215,34 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &9089698415895387942
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546144816395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &9089698415895387943
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546144816395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 2846322011576568507}
+  OpenDrawerSound: {fileID: 4385338686836788302}
+  openParameter: OpenDrawer
 --- !u!95 &9089698415936337255
 Animator:
   serializedVersion: 7
@@ -251544,6 +252362,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9089698415936337257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546187831113}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &9089698415936337258
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546187831113}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 5696369867485158401}
+  OpenDrawerSound: {fileID: 9089698415936337256}
+  openParameter: OpenDrawer
 --- !u!95 &9089698416035601013
 Animator:
   serializedVersion: 7
@@ -251566,6 +252412,34 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &9089698416035601014
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546282932315}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &9089698416035601015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546282932315}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 7772049951029462276}
+  OpenDrawerSound: {fileID: 4385338686447077662}
+  openParameter: OpenDrawer
 --- !u!95 &9089698416057581068
 Animator:
   serializedVersion: 7
@@ -251685,6 +252559,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9089698416057581070
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546311171106}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &9089698416057581071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546311171106}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 419339407}
+  OpenDrawerSound: {fileID: 9089698416057581069}
+  openParameter: OpenDrawer
 --- !u!95 &9089698416165249421
 Animator:
   serializedVersion: 7
@@ -251804,6 +252706,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9089698416165249423
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546412032931}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!95 &9089698416209803360
 Animator:
   serializedVersion: 7
@@ -251923,6 +252838,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9089698416209803362
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546460805710}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &9089698416209803363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546460805710}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 508206555}
+  OpenDrawerSound: {fileID: 9089698416209803361}
+  openParameter: OpenDrawer
 --- !u!95 &9089698416265090760
 Animator:
   serializedVersion: 7
@@ -251945,6 +252888,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &9089698416265090761
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546514486502}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!95 &9089698416466446940
 Animator:
   serializedVersion: 7
@@ -252064,6 +253020,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9089698416466446942
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3790396546715850866}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
 --- !u!23 &9098882771320958989
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -252178,6 +253147,19 @@ MonoBehaviour:
   correctFeedback: {fileID: 117272431308467377}
   wrongFeedback: {fileID: 0}
   InteractSound: {fileID: 53227794188919819}
+--- !u!114 &9146550604232291188
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7095783076067572639}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Activate
 --- !u!4 &9146864893292410614
 Transform:
   m_ObjectHideFlags: 0
@@ -252209,6 +253191,19 @@ MonoBehaviour:
   correctFeedback: {fileID: 125804775648630412}
   wrongFeedback: {fileID: 0}
   InteractSound: {fileID: 45961805956980278}
+--- !u!114 &9147166196651886927
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7090664165626315170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Activate
 --- !u!23 &9148583421709507126
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -252394,20 +253389,6 @@ Transform:
   - {fileID: 522148955706502279}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
---- !u!114 &9205621265671114584
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9034434124690233966}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8e2c1ac754d64c048a9ff4630175f61e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestNone
-  OpenDrawerSound: {fileID: 9205621265671114585}
-  openParameter: OpenDrawer
 --- !u!82 &9205621265671114585
 AudioSource:
   m_ObjectHideFlags: 0
@@ -252505,6 +253486,34 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9205621265671114586
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9034434124690233966}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Open
+--- !u!114 &9205621265671114587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9034434124690233966}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2460e46c9450e048bd182d148294ae7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawerChestOpen
+  item: {fileID: 1578150692}
+  OpenDrawerSound: {fileID: 9205621265671114585}
+  openParameter: OpenDrawer
 --- !u!1 &9209076214035816525
 GameObject:
   m_ObjectHideFlags: 0

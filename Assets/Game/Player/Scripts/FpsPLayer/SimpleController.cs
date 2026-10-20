@@ -141,12 +141,15 @@ public class SimpleController : MonoBehaviour
             else if (currentHoldTarget == null)
             {
                 InteractHUD.Instance?.ShowPrompt(holdTarget.promptText);
+            
+
             }
 
             return; // don't fall through to instant-interact when looking at a hold target
         }
 
         InteractHUD.Instance?.Hide();
+    
 
         // Existing instant (single-press) interactables - unchanged, but reuses
         // this frame's raycast instead of casting again.

@@ -807,7 +807,8 @@ GameObject:
   - component: {fileID: 5882519892057037794}
   - component: {fileID: 1888365682318298562}
   - component: {fileID: 6833872996262076504}
-  m_Layer: 6
+  - component: {fileID: 5075765434480432656}
+  m_Layer: 9
   m_Name: SamuraiArmorStand
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -906,6 +907,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &5075765434480432656
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7807930091513251484}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: An armor stand
 --- !u!1 &7840278864568345003
 GameObject:
   m_ObjectHideFlags: 0

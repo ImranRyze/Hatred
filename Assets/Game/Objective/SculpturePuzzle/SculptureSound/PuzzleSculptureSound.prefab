@@ -103,7 +103,8 @@ GameObject:
   - component: {fileID: 5338238901396009158}
   - component: {fileID: 337269013204337314}
   - component: {fileID: 5949213263991905303}
-  m_Layer: 0
+  - component: {fileID: 3236065759407616215}
+  m_Layer: 9
   m_Name: PuzzleSculptureSound
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -276,6 +277,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &3236065759407616215
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8017727229290100048}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Activate
 --- !u!1 &8352348022149364366
 GameObject:
   m_ObjectHideFlags: 0

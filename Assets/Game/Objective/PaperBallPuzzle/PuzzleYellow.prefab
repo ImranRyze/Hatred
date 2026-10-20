@@ -3258,6 +3258,7 @@ GameObject:
   - component: {fileID: 727852580957118331}
   - component: {fileID: 1482589371531645420}
   - component: {fileID: 8367265166003465477}
+  - component: {fileID: 2331910947360357479}
   m_Layer: 6
   m_Name: PuzzleYellow
   m_TagString: Untagged
@@ -3359,3 +3360,16 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &2331910947360357479
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9204333470064311179}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: A compessed Paper-ball

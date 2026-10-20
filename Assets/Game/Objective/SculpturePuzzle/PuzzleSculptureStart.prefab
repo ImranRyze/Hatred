@@ -518,6 +518,7 @@ GameObject:
   - component: {fileID: 4116918364755018620}
   - component: {fileID: 6553840063813799194}
   - component: {fileID: 5735674265959087736}
+  - component: {fileID: 8253595959255905615}
   m_Layer: 6
   m_Name: PuzzleSculptureStart
   m_TagString: Untagged
@@ -594,7 +595,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 70f990d1f5a455f41a37ec6b87d205cf, type: 3}
+  m_Resource: {fileID: 8300000, guid: 1a4f999798a0ada4bb6973529c9d511b, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -702,6 +703,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &8253595959255905615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8412102304116786522}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Activate
 --- !u!1 &8516600565384836704
 GameObject:
   m_ObjectHideFlags: 0

@@ -12,6 +12,7 @@ public class PlayerInventory : MonoBehaviour
     public Transform holdParent;     // A child of your Camera where items appear
     public float pickupRange;
     [SerializeField] private LayerMask pickupLayer;
+    [SerializeField] private LayerMask InteractLayer;
     public Transform dropPoint;
 
 
@@ -52,6 +53,7 @@ public class PlayerInventory : MonoBehaviour
     {
         // 1. Picking up items (E)
         if (Input.GetKeyDown(KeyCode.E)) PickupItem();
+        if (Input.GetKeyDown(KeyCode.Mouse0)) UseItem();
 
         // 2. Switching slots (1, 2, 3)
         if (Input.GetKeyDown(KeyCode.Alpha1)) SwitchSlot(0);
@@ -79,6 +81,34 @@ public class PlayerInventory : MonoBehaviour
 
             // --- NEW CODE START ---
             // 1. Check if we are looking at the Puzzle Frame
+
+
+            // 2. Existing Pickup Logic
+            ItemPickup pickup = hit.transform.GetComponent<ItemPickup>();
+            if (pickup != null)
+            {
+                ItemPickUpSound.Play();
+                for (int i = 0; i < slots.Length; i++)
+                {
+                    if (slots[i] == null)
+                    {
+                        slots[i] = pickup.itemData;
+                        UpdateUI();
+                        Destroy(hit.transform.gameObject);
+                        if (i == currentSlotIndex) EquipItem(i);
+                        return;
+                    }
+                }
+            }
+        }
+    }
+
+    void UseItem()
+    {
+
+        Ray ray = Camera.main.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0));
+        if (Physics.Raycast(ray, out RaycastHit hit, pickupRange, InteractLayer))
+        {
             PuzzleFrame frame = hit.transform.GetComponent<PuzzleFrame>();
             if (frame != null)
             {
@@ -147,24 +177,6 @@ public class PlayerInventory : MonoBehaviour
                         if (currentInHandItem != null) Destroy(currentInHandItem);
                         UpdateUI();
                         return; // Exit so we don't try to "pickup" the frame
-                    }
-                }
-            }
-
-            // 2. Existing Pickup Logic
-            ItemPickup pickup = hit.transform.GetComponent<ItemPickup>();
-            if (pickup != null)
-            {
-                ItemPickUpSound.Play();
-                for (int i = 0; i < slots.Length; i++)
-                {
-                    if (slots[i] == null)
-                    {
-                        slots[i] = pickup.itemData;
-                        UpdateUI();
-                        Destroy(hit.transform.gameObject);
-                        if (i == currentSlotIndex) EquipItem(i);
-                        return;
                     }
                 }
             }
