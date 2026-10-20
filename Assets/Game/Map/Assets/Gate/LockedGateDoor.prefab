@@ -104,7 +104,8 @@ GameObject:
   - component: {fileID: 261017220924291054}
   - component: {fileID: 3338464646665447551}
   - component: {fileID: 5632169451482224224}
-  m_Layer: 6
+  - component: {fileID: 5387560246486376683}
+  m_Layer: 9
   m_Name: GateLock
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -222,6 +223,19 @@ MonoBehaviour:
     visualCube: {fileID: 2775283869828555032}
     isPlaced: 0
   cubesPlaced: 0
+--- !u!114 &5387560246486376683
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4132337323188048424}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7071fbcb32c0960439d756290e928617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextIndicator
+  lookText: Escape
 --- !u!1 &6962912592624032022
 GameObject:
   m_ObjectHideFlags: 0
@@ -237,7 +251,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1373710365627786584
 Transform:
   m_ObjectHideFlags: 0

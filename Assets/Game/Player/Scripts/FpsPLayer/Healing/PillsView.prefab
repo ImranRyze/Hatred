@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 4903393861352902754}
   - component: {fileID: 159182119876917678}
   - component: {fileID: 6862610562552000628}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PillsView
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -71,7 +71,7 @@ GameObject:
   - component: {fileID: 8051487392740645832}
   - component: {fileID: 8491906527591570063}
   - component: {fileID: 2365967962611207514}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PillsView
   m_TagString: Untagged
   m_Icon: {fileID: 0}
